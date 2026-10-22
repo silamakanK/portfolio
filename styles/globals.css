@@ -7,7 +7,7 @@
   --surface: #0f172a;
   --foreground: #e2e8f0;
   --muted: #94a3b8;
-  --accent: #6366f1;
+  --accent: #3b82f6;
   --border: rgba(148, 163, 184, 0.22);
   --panel: rgba(15, 23, 42, 0.7);
   --panel-muted: rgba(148, 163, 184, 0.12);
@@ -21,7 +21,7 @@
   --surface: #ffffff;
   --foreground: #0b1120;
   --muted: #475569;
-  --accent: #4f46e5;
+  --accent: #2563eb;
   --border: rgba(100, 116, 139, 0.25);
   --panel: rgba(255, 255, 255, 0.92);
   --panel-muted: rgba(148, 163, 184, 0.15);
@@ -54,7 +54,7 @@ a {
 }
 
 ::selection {
-  background-color: rgba(99, 102, 241, 0.35);
+  background-color: rgba(59, 130, 246, 0.35);
   color: var(--foreground);
 }
 

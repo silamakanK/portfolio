@@ -83,8 +83,8 @@ export default function HeroSection() {
         </div>
       </div>
 
-      <div className="animate-fade-up relative mx-auto h-64 w-64 overflow-hidden rounded-[2.5rem] border border-white/10 bg-gradient-to-br from-[var(--accent)]/30 via-transparent to-purple-900/40 shadow-2xl sm:h-72 sm:w-72">
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_20%_20%,rgba(99,102,241,0.2),transparent_60%),radial-gradient(circle_at_80%_0%,rgba(244,114,182,0.25),transparent_55%)]" />
+      <div className="animate-fade-up relative mx-auto h-64 w-64 overflow-hidden rounded-[2.5rem] border border-white/10 bg-gradient-to-br from-[var(--accent)]/30 via-transparent to-blue-900/40 shadow-2xl sm:h-72 sm:w-72">
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_20%_20%,rgba(59,130,246,0.2),transparent_60%),radial-gradient(circle_at_80%_0%,rgba(34,211,238,0.18),transparent_55%)]" />
         <Image
           src="/images/profile.jpg"
           alt="Silamakan KAMISSOKO"

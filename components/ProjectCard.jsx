@@ -5,7 +5,7 @@ import { FiArrowUpRight, FiGithub } from "react-icons/fi";
 import { useTranslations } from "@/context/LocaleContext";
 
 const gradients = [
-  "from-indigo-950/70 via-slate-900 to-purple-950/70",
+  "from-blue-950/70 via-slate-900 to-sky-950/70",
   "from-emerald-950/70 via-slate-900 to-lime-950/60",
   "from-sky-950/70 via-slate-900 to-cyan-950/60",
   "from-rose-950/70 via-slate-900 to-orange-950/60",
