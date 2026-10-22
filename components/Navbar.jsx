@@ -24,6 +24,7 @@ function NavItem({ href, label, isActive, onClick }) {
           ? "text-[var(--foreground)]"
           : "text-[var(--muted)] hover:text-[var(--foreground)]"
       }`}
+      aria-current={isActive ? "page" : undefined}
     >
       {label}
       {isActive && (
@@ -83,12 +84,14 @@ export default function Navbar() {
       <div className="mx-auto flex w-full max-w-6xl items-center justify-between px-4 py-4 md:px-8">
         <Link
           href="/"
-          className="flex items-center gap-2 text-sm font-semibold uppercase tracking-[0.4em] text-[var(--foreground)]"
+          className="flex min-w-0 items-center gap-2 text-sm font-semibold uppercase text-[var(--foreground)]"
         >
           <span className="flex h-10 w-10 items-center justify-center rounded-lg bg-[var(--accent)] text-base font-bold text-white">
             SK
           </span>
-          {content.nav.brand}
+          <span className="max-w-[calc(100vw-8rem)] truncate text-xs tracking-[0.16em] sm:text-sm sm:tracking-[0.4em] md:max-w-none">
+            {content.nav.brand}
+          </span>
         </Link>
 
         <nav className="hidden items-center gap-8 md:flex">
@@ -143,17 +146,19 @@ export default function Navbar() {
           className="inline-flex h-10 w-10 items-center justify-center rounded-lg border text-[var(--foreground)] md:hidden"
           onClick={() => setIsOpen((prev) => !prev)}
           aria-label={isOpen ? content.nav.menu.close : content.nav.menu.open}
+          aria-expanded={isOpen}
+          aria-controls="mobile-navigation"
           style={{ borderColor: "var(--border)" }}
         >
           {isOpen ? <FiX size={20} /> : <FiMenu size={20} />}
         </button>
       </div>
 
-      {isOpen && (
-        <div
-          className="border-t px-4 py-4 md:hidden"
-          style={{ borderColor: "var(--border)", backgroundColor: "var(--surface)" }}
-        >
+      <div
+        id="mobile-navigation"
+        className={`${isOpen ? "block" : "hidden"} border-t px-4 py-4 md:hidden`}
+        style={{ borderColor: "var(--border)", backgroundColor: "var(--surface)" }}
+      >
           <nav className="flex flex-col gap-4">
             {navLinks.map((link) => (
               <NavItem
@@ -203,8 +208,7 @@ export default function Navbar() {
               {locale === "fr" ? "EN" : "FR"}
             </button>
           </div>
-        </div>
-      )}
+      </div>
     </header>
   );
 }

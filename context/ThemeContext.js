@@ -1,16 +1,16 @@
 import { createContext, useContext, useEffect, useMemo, useState } from "react";
 
 const ThemeContext = createContext({
-  theme: "dark",
+  theme: "light",
   toggleTheme: () => {},
   setTheme: () => {},
-  isDark: true,
+  isDark: false,
 });
 
 const STORAGE_KEY = "sk-theme";
 
 export function ThemeProvider({ children }) {
-  const [theme, setTheme] = useState("dark");
+  const [theme, setTheme] = useState("light");
 
   useEffect(() => {
     if (typeof window === "undefined") {
@@ -21,7 +21,7 @@ export function ThemeProvider({ children }) {
       setTheme(storedTheme);
       applyTheme(storedTheme);
     } else {
-      applyTheme("dark");
+      applyTheme("light");
     }
   }, []);
 
@@ -55,4 +55,7 @@ function applyTheme(theme) {
     return;
   }
   document.documentElement.setAttribute("data-theme", theme);
+  document
+    .querySelector('meta[name="theme-color"]')
+    ?.setAttribute("content", theme === "light" ? "#f7f9fc" : "#020617");
 }

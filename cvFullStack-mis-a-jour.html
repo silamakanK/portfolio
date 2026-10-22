@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>CV — Silamakan Kamissoko</title>
+<style>
+@page { size: A4; margin: 10mm 13mm 9mm; }
+* { box-sizing: border-box; }
+body { margin: 0; color: #292d32; font: 9.3pt/1.24 Arial, Helvetica, sans-serif; }
+a { color: inherit; text-decoration: none; }
+header { display: grid; grid-template-columns: 1fr auto; gap: 5mm; align-items: end; padding-bottom: 2.5mm; border-bottom: 1px solid #263746; }
+h1 { margin: 0 0 1mm; font-size: 27pt; line-height: 1; letter-spacing: -.5pt; }
+.role { font-weight: 700; font-size: 12pt; margin-bottom: 1.5mm; }
+.links { color: #56616b; font-size: 8pt; }
+.contact { text-align: right; color: #56616b; line-height: 1.45; font-size: 8.8pt; }
+.summary { margin: 3mm 0 3mm; font-size: 9.3pt; line-height: 1.3; }
+h2 { font-size: 11.8pt; letter-spacing: .8pt; margin: 2.8mm 0 1.7mm; padding-bottom: .8mm; border-bottom: 1px solid #87939e; text-transform: uppercase; }
+.job { margin: 0 0 2.3mm; }
+.job-head { display: flex; justify-content: space-between; gap: 4mm; align-items: baseline; }
+.job-title { font-size: 9.6pt; font-weight: 700; }
+.date { flex: none; color: #5d6872; font-size: 8.8pt; }
+.bullets { margin: .8mm 0 0; padding-left: 4mm; }
+.bullets li { margin: 0 0 .5mm; }
+.project { margin: 0 0 1.3mm; }
+.project strong { font-size: 8.7pt; }
+.edu { display: flex; justify-content: space-between; gap: 4mm; margin-bottom: .8mm; }
+.edu strong { font-weight: 700; }
+.muted { color: #58636d; }
+.skills { margin: 0; padding-left: 4mm; display: grid; grid-template-columns: 1fr 1fr; column-gap: 7mm; row-gap: .8mm; }
+.skills li { padding-left: 0; }
+.languages { margin: 0; }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>Silamakan KAMISSOKO</h1>
+    <div class="role">Développeur Full Stack</div>
+    <div class="links"><a href="https://www.linkedin.com/in/silamakankamissoko/">linkedin.com/in/silamakankamissoko</a> &nbsp;·&nbsp; <a href="https://portfolio-silamakan.vercel.app">portfolio-silamakan.vercel.app</a></div>
+  </div>
+  <div class="contact">07 58 40 21 29<br>silamakankamissoko@gmail.com<br>Paris, Île-de-France</div>
+</header>
+<p class="summary">Développeur Full Stack diplômé d’un Bac+5 à l’EEMI Paris, avec plus de trois ans d’expérience en développement web. Je conçois des interfaces, développe des API REST et optimise des bases de données SQL. Lors de mon dernier stage chez Wave Transport, j’ai contribué à une application de gestion logistique et à ses tableaux de bord. Je recherche une nouvelle opportunité pour développer des solutions utiles et fiables au sein d’une équipe.</p>
+
+<h2>Expérience professionnelle</h2>
+<section class="job">
+  <div class="job-head"><div class="job-title">Développeur Full Stack — Wave Transport <span class="muted">(Stage)</span></div><div class="date">Juillet 2026 – Septembre 2026</div></div>
+  <ul class="bullets"><li>Développement d’une application de gestion logistique avec WeWeb, Supabase et JavaScript.</li><li>Création de tableaux de bord pour suivre les livreurs, tournées, documents et réclamations.</li><li>Conception de fonctionnalités métier et optimisation de PostgreSQL/Supabase : sécurité RLS, authentification et Edge Functions.</li></ul>
+</section>
+<section class="job">
+  <div class="job-head"><div class="job-title">Développeur Backend Ruby on Rails — Akilee <span class="muted">(Stage)</span></div><div class="date">Mai 2025 – Novembre 2025</div></div>
+  <ul class="bullets"><li>Conception et sécurisation d’API REST en Ruby on Rails, consommées par une application React.</li><li>Analyse et optimisation des endpoints, développement de tests RSpec et diagnostic d’incidents en production.</li><li>Collaboration avec les équipes frontend et produit, revues de code et cérémonies Agile Scrum.</li></ul>
+</section>
+<section class="job">
+  <div class="job-head"><div class="job-title">Développeur Full Stack — Soelog <span class="muted">(Stage)</span></div><div class="date">Mars 2024 – Septembre 2024</div></div>
+  <ul class="bullets"><li>Développement de fonctionnalités métier en PHP et d’interfaces en JavaScript, HTML5 et CSS3.</li><li>Optimisation SQL et mise en cache Redis, réduisant de 40 % le chargement des pages critiques.</li><li>Intégration d’API REST, gestion des flux de données et résolution de bugs avec Git.</li></ul>
+</section>
+<section class="job">
+  <div class="job-head"><div class="job-title">Développeur WordPress — Heber Sénégal</div><div class="date">Août 2022 – Février 2024</div></div>
+  <ul class="bullets"><li>Conception et développement de sites WordPress personnalisés, adaptés aux besoins des clients.</li><li>Maintenance évolutive et corrective, mises à jour et sécurisation des sites existants.</li><li>Diagnostic et correction des anomalies techniques et fonctionnelles.</li><li>Recueil des besoins, échanges avec les clients et suivi des demandes jusqu’à leur validation.</li><li>Rédaction de documentation technique et de guides utilisateurs.</li></ul>
+</section>
+
+<h2>Projets</h2>
+<div class="project"><strong>Mobili</strong> <span class="muted">Node.js, Express, React, PostgreSQL, Docker, GitHub Actions</span> — Application de réservation de billets avec parcours voyageur, agent et administrateur. API conçue avec Prisma ; tests Jest/Supertest, analyse SonarCloud, déploiement et suivi Sentry/UptimeRobot.</div>
+<div class="project"><strong>NutriSmart</strong> <span class="muted">Next.js, TypeScript, Supabase, OpenAI, Tailwind CSS, Docker, Vercel</span> — Génération de recettes personnalisées, analyse nutritionnelle et liste de courses intelligente propulsées par l’IA.</div>
+<div class="project"><strong>Streemi</strong> <span class="muted">Symfony 7, PHP 8.3, PostgreSQL, Doctrine, Docker</span> — Plateforme de streaming avec gestion de données relationnelles, API backend et architecture modulaire sécurisée.</div>
+
+<h2>Formation</h2>
+<div class="edu"><div><strong>Mastère Lead Développeur Full Stack</strong> <span class="muted">(Bac+5 — Titre RNCP niveau 7)</span></div><div class="date">EEMI, Paris · 2024–2026</div></div>
+<div class="edu"><div><strong>Licence Développement d’Applications Réparties</strong></div><div class="date">ESMT, Dakar · 2019–2022</div></div>
+
+<h2>Compétences techniques</h2>
+<ul class="skills"><li><strong>Backend :</strong> Java, Spring Boot, API REST, Node.js, Ruby on Rails, PHP (POO), JUnit, RSpec</li><li><strong>Frontend :</strong> Angular, Next.js, React, JavaScript, HTML5, CSS3</li><li><strong>Données & échanges :</strong> PostgreSQL, SQL, Redis, JSON, XML, modélisation</li><li><strong>Outils & déploiement :</strong> Docker, Kubernetes, Terraform, Ansible, GitLab CI/CD, Git, Linux</li></ul>
+<h2>Langues</h2>
+<p class="languages"><strong>Anglais :</strong> niveau B2</p>
+</body>
+</html>

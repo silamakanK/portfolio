@@ -1,3 +1,5 @@
+import { profile } from "@/data/profile";
+
 export const translations = {
   fr: {
     nav: {
@@ -8,94 +10,128 @@ export const translations = {
         contact: "Contact",
       },
       brand: "Silamakan KAMISSOKO",
+      skipToContent: "Aller au contenu principal",
       menu: {
         open: "Ouvrir la navigation",
         close: "Fermer la navigation",
       },
     },
+    metadata: {
+      home: {
+        title: "Silamakan KAMISSOKO — Développeur Full Stack | Portfolio",
+        description: "Développeur Full Stack diplômé de l’EEMI Paris. Découvrez son parcours, ses stages, ses projets web et ses compétences.",
+      },
+      about: {
+        title: "À propos — Développeur Full Stack | Silamakan KAMISSOKO",
+        description: "Parcours professionnel, stages, formations et langues de Silamakan KAMISSOKO, Développeur Full Stack diplômé de l’EEMI Paris.",
+      },
+      projects: {
+        title: "Projets web — Développeur Full Stack | Silamakan KAMISSOKO",
+        description: "Découvrez les projets web de Silamakan KAMISSOKO, Développeur Full Stack : applications, API, bases de données, tests et déploiement.",
+      },
+      contact: {
+        title: "Contact — Développeur Full Stack | Silamakan KAMISSOKO",
+        description: "Contacter Silamakan KAMISSOKO, Développeur Full Stack diplômé de l’EEMI Paris et ouvert aux opportunités professionnelles.",
+      },
+      notFound: {
+        title: "Page introuvable — Développeur Full Stack | Silamakan KAMISSOKO",
+        description: "Cette page n’existe pas. Retrouvez les projets et le parcours de Silamakan KAMISSOKO, Développeur Full Stack.",
+        heading: "Page introuvable",
+        backHome: "Retour à l’accueil",
+      },
+      projectDetailSuffix: "Projet Full Stack | Silamakan KAMISSOKO",
+    },
     hero: {
-      badge: "Développeur Full Stack · DevOps · DevSecOps",
-      name: "Silamakan KAMISSOKO",
+      badge: "Ouvert aux opportunités professionnelles",
+      role: "Développeur Full Stack",
+      name: profile.name,
       description:
-        "Développeur Full Stack (Bac+5 – EEMI Paris, 2026) avec 3 expériences en entreprise sur Java Spring Boot, Angular, PHP et Ruby on Rails, du backend à l’interface utilisateur. Pratique opérationnelle d’un pipeline CI/CD complet (tests automatisés, analyse de code, déploiement continu, monitoring) et de la sécurisation des applications (API, accès, dépendances). Disponible immédiatement pour un stage, un CDD ou un CDI.",
-      highlights: [
-        "Backend & API REST (Java, Node.js, PHP, Ruby on Rails)",
-        "Pipeline CI/CD complet (tests, analyse, déploiement)",
-        "Sécurisation des applications (API, accès, dépendances)",
-      ],
-      ctaProjects: "Découvrir mes projets",
+        "Développeur Full Stack diplômé d’un Bac+5 à l’EEMI Paris, je conçois des applications web, des API REST et des solutions métier. Mes expériences et mes projets associent développement, bases de données SQL, tests automatisés et déploiement. Ouvert à de nouvelles opportunités professionnelles.",
+      ctaProjects: "Voir mes projets",
+      ctaCv: "Télécharger mon CV",
       ctaContact: "Me contacter",
       locationTag: "Paris, Île-de-France",
-      rhythmTag: "Stage, CDD ou CDI",
+      rhythmTag: "Stage, CDI ou CDD",
       availabilityTag: "Disponible immédiatement",
       portraitRole: "Développeur Full Stack",
-      portraitDegree: "Mastère Lead Dev Full Stack · EEMI Paris",
+      portraitDegree: profile.degree.fr,
     },
     home: {
       skills: {
         title: "Compétences principales",
         description:
-          "Du frontend au backend, en passant par la cybersécurité et le DevOps, j’intègre les meilleures pratiques pour livrer des applications modernes et stables.",
+          "Des compétences reliées aux projets et stages où elles sont utilisées. Les autres technologies listées dans le CV restent identifiées séparément.",
       },
       experiences: {
         title: "Expériences professionnelles",
         intro:
-          "Mes stages et missions m’ont permis d’intervenir sur des contextes variés — de la conception d’API sécurisées à la mise en production d’applications web performantes.",
-        cards: [
-          {
-            role: "Développeur Backend Ruby on Rails",
-            company: "Akilee",
-            period: "Mai 2025 — Novembre 2025",
-            summary:
-              "Conception et sécurisation d’API REST en Ruby on Rails consommées par l’équipe frontend React, optimisation des endpoints critiques (-30 % de temps de réponse), tests unitaires RSpec et résolution proactive de bugs critiques en production, en environnement Agile Scrum.",
-          },
-          {
-            role: "Développeur Fullstack",
-            company: "Soelog",
-            period: "Mars 2024 — Septembre 2024",
-            summary:
-              "Développement de fonctionnalités fullstack (PHP, JavaScript/HTML5/CSS3), optimisation SQL et mise en cache Redis (-40 % de temps de chargement), intégration de services tiers via API REST et participation aux revues de code et cérémonies Agile.",
-          },
-          {
-            role: "Développeur Web Fullstack",
-            company: "HeberSenegal",
-            period: "Août 2022 — Février 2024",
-            summary:
-              "Développement d’applications Laravel (API REST, routes, middleware, authentification) et d’interfaces dynamiques avec Angular/TypeScript, montées de version et refactoring, analyse des besoins clients et rédaction de documentation technique.",
-          },
-        ],
+          "Trois stages en développement full stack et backend, présentés avec leurs dates et technologies respectives.",
+        technologiesLabel: "Technologies",
         cta: "Voir tout mon parcours",
       },
       projects: {
         title: "Projets en vedette",
         description:
-          "Découvrez quelques projets qui illustrent ma polyvalence, ma rigueur technique et ma passion pour le développement d’applications modernes.",
+          "Mobili, NutriSmart et Streemi illustrent mon travail sur des applications web, les données et leur déploiement.",
         cta: "Voir tous les projets",
+      },
+      contact: {
+        title: "Un projet ou une opportunité ?",
+        description:
+          "Je suis ouvert aux échanges autour d’un poste, d’un stage ou d’un projet web. Contactez-moi pour en discuter.",
+        cta: "Échanger avec moi",
       },
     },
     skills: {
       categories: {
         frontend: "Frontend",
-        backend: "Backend",
-        databases: "Bases de données & Échanges",
-        devops: "Infrastructure & Monitoring",
+        backend: "Backend & API",
+        databases: "Données",
+        quality: "Tests & Qualité",
+        devops: "Déploiement & outils projet",
       },
+      additionalTitle: "Autres technologies mentionnées dans le CV",
+      additionalDescription:
+        "Java / Spring Boot, Angular, Laravel, Kubernetes et Ansible apparaissent dans le CV ; aucun contexte de projet ou de stage n’est précisé ici.",
     },
     projectCard: {
-      openSource: "Open source",
-      code: "Code",
-      demo: "Demo live",
+      source: "Code source",
+      viewProject: "Voir le projet",
+      previewUnavailable: "Aperçu du projet indisponible",
+    },
+    projectDetail: {
+      back: "Retour aux projets",
+      context: "Contexte",
+      need: "Besoin traité",
+      status: "Contexte et état documenté",
+      features: "Fonctionnalités documentées",
+      contribution: "Contribution personnelle",
+      architecture: "Architecture simplifiée",
+      technologies: "Technologies",
+      testing: "Tests et automatisation",
+      deployment: "Déploiement et suivi",
+      screenshots: "Captures disponibles",
+      screenshotCaption: "Capture issue du dépôt du projet.",
+      noScreenshot: "Aucune capture authentique de l’interface n’a été trouvée dans les sources consultées.",
+      source: "Code source",
+      demo: "Démo en ligne",
+      noDemo: "Aucune démonstration publique n’est documentée pour ce projet.",
     },
     projectsPage: {
       title: "Projets",
       description:
-        "Une sélection de projets personnels et académiques axés sur la performance, la sécurité et la qualité logicielle.",
+        "Une sélection de projets web, avec leur contexte, leur objectif métier, leurs technologies et leurs liens.",
     },
     about: {
       title: "À propos",
+      experience: {
+        title: "Parcours professionnel",
+        technologies: "Stack",
+        contributions: "Contributions",
+      },
       paragraphs: [
-        "Je suis Silamakan KAMISSOKO, étudiant en Mastère Lead Développeur Full Stack à l’EEMI Paris. Passionné par la technologie, j’aime concevoir des applications fiables, performantes et centrées sur l’expérience utilisateur.",
-        "Mon parcours entre le Sénégal et la France m’a permis d’acquérir une solide expérience technique, du développement backend au DevOps, tout en cultivant la rigueur, la collaboration et la veille technologique.",
+        "Je suis Silamakan KAMISSOKO, développeur Full Stack diplômé d’un Bac+5 à l’EEMI Paris. J’aime concevoir des applications web utiles et fiables, des API aux bases de données et aux interfaces utilisateur.",
+        "Mon expérience professionnelle comprend des stages chez Wave Transport, Akilee et Soelog. Mes projets personnels et académiques m’ont également permis de travailler sur les tests automatisés, les pipelines CI/CD et le suivi d’applications déployées.",
       ],
       contactCard: {
         title: "Coordonnées",
@@ -103,52 +139,50 @@ export const translations = {
         phoneLabel: "Téléphone",
         locationLabel: "Localisation",
         availabilityLabel: "Disponibilité",
-        availabilityValue: "Stage, CDD ou CDI · Disponible immédiatement",
       },
       education: {
         title: "Formations",
         description:
-          "Un parcours académique orienté vers l’excellence technique et la cybersécurité appliquée.",
+          "Formation et diplômes indiqués dans mon CV.",
         items: [
           {
             title: "Mastère Lead Développeur Full Stack (Bac+5 – Titre RNCP Niveau 7)",
             school: "EEMI Paris",
             period: "2024 — 2026",
-            bullets: [
-              "Développement Full Stack : Java (Spring Boot), Node.js, PHP, Angular, React, Next.js, TypeScript, SQL",
-              "Architecture & API : conception sécurisée, WebSocket, scalabilité cloud (AWS, Azure, GCP)",
-              "Cybersécurité : pentesting, chiffrement, RGPD, supervision applicative",
-              "Méthodologies Agiles & Leadership : gestion d’équipe, Scrum, CI/CD et intégration continue",
-            ],
+            bullets: ["Formation diplômante en développement Full Stack."],
           },
           {
             title: "Licence en Développement d’Applications Réparties",
             school: "ESMT Dakar",
             period: "2019 — 2022",
-            bullets: [
-              "Spécialisation en architectures distribuées et optimisation des performances.",
-              "Projets collaboratifs sur des plateformes web et mobiles dans différents secteurs.",
-            ],
+            bullets: [],
           },
         ],
       },
+      languages: {
+        title: "Langues",
+        items: [
+          { name: "Français", level: "Langue maternelle" },
+          { name: "Anglais", level: "B2 · Intermédiaire" },
+        ],
+      },
       values: {
-        title: "Valeurs & soft skills",
+        title: "Exemples de collaboration",
         items: [
           {
-            title: "Rigueur & Fiabilité",
+            title: "Tests et qualité",
             description:
-              "Je conçois chaque application avec un souci constant de qualité, de sécurité et de maintenabilité.",
+              "Chez Akilee, développement de tests unitaires avec RSpec et diagnostic de bugs en production.",
           },
           {
-            title: "Collaboration & Esprit d’équipe",
+            title: "Compréhension des besoins logistiques",
             description:
-              "La réussite d’un projet passe par la communication, l’écoute et la complémentarité des profils techniques et fonctionnels.",
+              "Chez Wave Transport, création de tableaux de bord et de fonctionnalités métier pour le suivi logistique.",
           },
           {
-            title: "Apprentissage continu",
+            title: "Collaboration frontend et produit",
             description:
-              "Toujours en veille sur les nouvelles technologies, je cherche à améliorer mes compétences et à innover au quotidien.",
+              "Chez Akilee, collaboration avec les équipes frontend et produit pour fiabiliser les échanges de données.",
           },
         ],
       },
@@ -163,7 +197,7 @@ export const translations = {
     contact: {
       title: "Contactez-moi",
       intro:
-        "À la recherche d’un développeur Full Stack pour un stage de fin d’études ou d’un collaborateur sur un projet web ? Discutons-en.",
+        "Développeur Full Stack diplômé de l’EEMI Paris, je suis ouvert aux opportunités professionnelles et disponible pour un stage, un CDI ou un CDD. Parlons de votre recrutement ou de votre besoin produit.",
       form: {
         nameLabel: "Nom",
         namePlaceholder: "Votre nom",
@@ -179,10 +213,12 @@ export const translations = {
       },
       asideTitle: "Coordonnées directes",
       asideDescription:
-        "Disponible du lundi au vendredi · Réponse sous 48h ouvrées.",
+        "Pour une opportunité Full Stack ou une question sur mes projets, contactez-moi par le canal qui vous convient.",
       socials: {
         email: "Email",
         phone: "Téléphone",
+        location: "Localisation",
+        whatsapp: "Écrire sur WhatsApp",
         github: "GitHub",
         linkedin: "LinkedIn",
       },
@@ -217,94 +253,128 @@ export const translations = {
         contact: "Contact",
       },
       brand: "Silamakan KAMISSOKO",
+      skipToContent: "Skip to main content",
       menu: {
         open: "Open navigation",
         close: "Close navigation",
       },
     },
+    metadata: {
+      home: {
+        title: "Silamakan KAMISSOKO — Full-Stack Developer | Portfolio",
+        description: "Full-Stack Developer with a degree from EEMI Paris. Explore his experience, internships, web projects, and skills.",
+      },
+      about: {
+        title: "About — Full-Stack Developer | Silamakan KAMISSOKO",
+        description: "Professional experience, internships, education, and languages of Silamakan KAMISSOKO, an EEMI Paris Full-Stack Developer.",
+      },
+      projects: {
+        title: "Web Projects — Full-Stack Developer | Silamakan KAMISSOKO",
+        description: "Explore web projects by Silamakan KAMISSOKO, Full-Stack Developer: applications, APIs, databases, testing, and deployment.",
+      },
+      contact: {
+        title: "Contact — Full-Stack Developer | Silamakan KAMISSOKO",
+        description: "Contact Silamakan KAMISSOKO, an EEMI Paris Full-Stack Developer open to professional opportunities.",
+      },
+      notFound: {
+        title: "Page Not Found — Full-Stack Developer | Silamakan KAMISSOKO",
+        description: "This page does not exist. Explore the projects and experience of Silamakan KAMISSOKO, Full-Stack Developer.",
+        heading: "Page not found",
+        backHome: "Back to home",
+      },
+      projectDetailSuffix: "Full-Stack Project | Silamakan KAMISSOKO",
+    },
     hero: {
-      badge: "Full-Stack Developer · DevOps · DevSecOps",
-      name: "Silamakan KAMISSOKO",
+      badge: "Open to professional opportunities",
+      role: "Full-Stack Developer",
+      name: profile.name,
       description:
-        "Full-Stack Developer (Master’s level – EEMI Paris, 2026) with 3 professional experiences spanning Java Spring Boot, Angular, PHP and Ruby on Rails, from backend to user interface. Hands-on experience with a complete CI/CD pipeline (automated testing, code analysis, continuous deployment, monitoring) and application security (APIs, access control, dependencies). Available immediately for an internship, fixed-term or permanent contract.",
-      highlights: [
-        "Backend & REST APIs (Java, Node.js, PHP, Ruby on Rails)",
-        "Full CI/CD pipeline (testing, analysis, deployment)",
-        "Application security (APIs, access, dependencies)",
-      ],
+        "I’m a Full-Stack Developer with a Bac+5 degree from EEMI Paris. I build web applications, REST APIs, and business solutions. My experience and projects combine software development, SQL databases, automated testing, and deployment. I’m open to new professional opportunities.",
       ctaProjects: "View my projects",
+      ctaCv: "Download my CV",
       ctaContact: "Get in touch",
       locationTag: "Paris, Île-de-France",
-      rhythmTag: "Internship, fixed-term or permanent",
+      rhythmTag: "Internship, permanent or fixed-term",
       availabilityTag: "Available immediately",
       portraitRole: "Full-Stack Developer",
-      portraitDegree: "Lead Developer Master’s Degree · EEMI Paris",
+      portraitDegree: profile.degree.en,
     },
     home: {
       skills: {
         title: "Core Skills",
         description:
-          "From frontend to backend, including DevOps and cybersecurity, I leverage modern technologies to deliver stable, secure, and high-performing applications.",
+          "Skills are linked to the projects and internships where they are used. Other technologies listed on the CV are identified separately.",
       },
       experiences: {
         title: "Professional Experience",
         intro:
-          "Through my internships and development projects, I have worked on backend APIs, frontend integrations, and production-ready applications with a strong focus on security and maintainability.",
-        cards: [
-          {
-            role: "Backend Developer (Ruby on Rails)",
-            company: "Akilee",
-            period: "May 2025 — November 2025",
-            summary:
-              "Designed and secured REST APIs in Ruby on Rails consumed by the React frontend team, optimised critical endpoints (-30% response time), wrote RSpec unit tests, and proactively resolved critical production bugs in an Agile Scrum environment.",
-          },
-          {
-            role: "Full-Stack Developer",
-            company: "Soelog",
-            period: "Mar 2024 — Sep 2024",
-            summary:
-              "Built fullstack features (PHP, JavaScript/HTML5/CSS3), optimised SQL queries and added Redis caching (-40% load times), integrated third-party services via REST APIs, and took part in code reviews and Agile ceremonies.",
-          },
-          {
-            role: "Full-Stack Web Developer",
-            company: "HeberSenegal",
-            period: "Aug 2022 — Feb 2024",
-            summary:
-              "Built Laravel applications (REST APIs, routing, middleware, authentication) and dynamic interfaces with Angular/TypeScript, handled version upgrades and refactoring, gathered client requirements, and wrote technical documentation.",
-          },
-        ],
+          "Three full-stack and backend internships, each listed with its dates and technologies.",
+        technologiesLabel: "Technologies",
         cta: "Explore my journey",
       },
       projects: {
         title: "Featured Projects",
         description:
-          "A selection of projects showcasing my versatility, technical rigor, and passion for building innovative web applications.",
+          "Mobili, NutriSmart, and Streemi showcase my work on web applications, data, and deployment.",
         cta: "See all projects",
+      },
+      contact: {
+        title: "A project or opportunity?",
+        description:
+          "I’m open to conversations about a role, internship, or web project. Get in touch and let’s talk.",
+        cta: "Contact me",
       },
     },
     skills: {
       categories: {
         frontend: "Frontend",
-        backend: "Backend",
-        databases: "Databases & Data Exchange",
-        devops: "Infrastructure & Monitoring",
+        backend: "Backend & API",
+        databases: "Data",
+        quality: "Testing & Quality",
+        devops: "Deployment & project tools",
       },
+      additionalTitle: "Other technologies listed on the CV",
+      additionalDescription:
+        "Java / Spring Boot, Angular, Laravel, Kubernetes, and Ansible appear on the CV; no project or internship context is specified here.",
     },
     projectCard: {
-      openSource: "Open source",
-      code: "Code",
-      demo: "Demo live",
+      source: "Source code",
+      viewProject: "View project",
+      previewUnavailable: "Project preview unavailable",
+    },
+    projectDetail: {
+      back: "Back to projects",
+      context: "Context",
+      need: "Need addressed",
+      status: "Documented context and status",
+      features: "Documented features",
+      contribution: "Individual contribution",
+      architecture: "Simplified architecture",
+      technologies: "Technologies",
+      testing: "Testing and automation",
+      deployment: "Deployment and monitoring",
+      screenshots: "Available screenshots",
+      screenshotCaption: "Screenshot from the project repository.",
+      noScreenshot: "No authentic interface screenshot was found in the sources inspected.",
+      source: "Source code",
+      demo: "Live demo",
+      noDemo: "No public demo is documented for this project.",
     },
     projectsPage: {
       title: "Projects",
       description:
-        "A curated list of academic and personal projects focused on performance, security, and software quality.",
+        "A selection of web projects, with their context, purpose, technologies, and links.",
     },
     about: {
       title: "About",
+      experience: {
+        title: "Professional Experience",
+        technologies: "Stack",
+        contributions: "Contributions",
+      },
       paragraphs: [
-        "I’m Silamakan KAMISSOKO, a Master’s student in Lead Full-Stack Development at EEMI Paris. Passionate about technology, I design secure and user-centered applications while continuously improving my technical and leadership skills.",
-        "My journey across Senegal and France has given me a strong technical foundation, from backend development to DevOps and cybersecurity, as well as a deep appreciation for teamwork, innovation, and continuous learning.",
+        "I’m Silamakan KAMISSOKO, a Full-Stack Developer with a Bac+5 degree from EEMI Paris. I enjoy building useful, reliable web applications and working across APIs, databases, and user interfaces.",
+        "My professional experience includes internships at Wave Transport, Akilee, and Soelog. My personal and academic projects have also given me experience with automated testing, CI/CD, and monitoring deployed applications.",
       ],
       contactCard: {
         title: "Contact details",
@@ -312,52 +382,50 @@ export const translations = {
         phoneLabel: "Phone",
         locationLabel: "Location",
         availabilityLabel: "Availability",
-        availabilityValue: "Internship, fixed-term or permanent · Available immediately",
       },
       education: {
         title: "Education",
         description:
-          "An academic background focused on full-stack development, security, and high-performing systems.",
+          "Education and qualifications listed in my CV.",
         items: [
           {
             title: "Lead Full-Stack Developer Master’s Degree (RNCP Level 7)",
             school: "EEMI Paris",
             period: "2024 — 2026",
-            bullets: [
-              "Full-stack development: Java (Spring Boot), Node.js, PHP, Angular, React, Next.js, TypeScript, SQL",
-              "Architecture & APIs: secure API design, WebSocket, and cloud scalability (AWS, Azure, GCP)",
-              "Cybersecurity: pentesting, encryption, GDPR compliance, and monitoring",
-              "Agile methodologies & leadership: Scrum Master, team management, CI/CD, and project delivery",
-            ],
+            bullets: ["Degree programme in Full-Stack Development."],
           },
           {
             title: "Bachelor’s Degree in Distributed Application Development",
             school: "ESMT Dakar",
             period: "2019 — 2022",
-            bullets: [
-              "Specialized in distributed architectures, data modeling, and performance optimization.",
-              "Collaborative projects across sectors like education, e-commerce, and energy.",
-            ],
+            bullets: [],
           },
         ],
       },
+      languages: {
+        title: "Languages",
+        items: [
+          { name: "French", level: "Native" },
+          { name: "English", level: "B2 · Intermediate" },
+        ],
+      },
       values: {
-        title: "Values & Soft Skills",
+        title: "Examples of Collaboration",
         items: [
           {
-            title: "Rigor & Reliability",
+            title: "Testing and quality",
             description:
-              "Building secure and maintainable codebases through testing, monitoring, and clear documentation.",
+              "At Akilee, wrote unit tests with RSpec and diagnosed production bugs.",
           },
           {
-            title: "Collaboration & Team Spirit",
+            title: "Understanding logistics needs",
             description:
-              "Encouraging open communication and sharing knowledge to strengthen technical and business collaboration.",
+              "At Wave Transport, created dashboards and business features for logistics tracking.",
           },
           {
-            title: "Continuous Learning",
+            title: "Frontend and product collaboration",
             description:
-              "Staying up-to-date with emerging technologies and improving my technical stack to innovate efficiently.",
+              "At Akilee, worked with frontend and product teams to make data exchanges more reliable.",
           },
         ],
       },
@@ -372,7 +440,7 @@ export const translations = {
     contact: {
       title: "Get in Touch",
       intro:
-        "Looking for a full-stack developer for a final-year internship, or want to collaborate on a web project? Let’s talk!",
+        "I’m an EEMI Paris Full-Stack Developer, open to professional opportunities and available for an internship, permanent or fixed-term role. Let’s talk about your hiring needs or product.",
       form: {
         nameLabel: "Name",
         namePlaceholder: "Your name",
@@ -387,10 +455,12 @@ export const translations = {
       },
       asideTitle: "Quick contact",
       asideDescription:
-        "Available Monday to Friday · CET timezone · replies within 48 hours.",
+        "For a Full-Stack opportunity or a question about my projects, contact me through whichever channel suits you.",
       socials: {
         email: "Email",
         phone: "Phone",
+        location: "Location",
+        whatsapp: "Message me on WhatsApp",
         github: "GitHub",
         linkedin: "LinkedIn",
       },
