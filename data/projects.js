@@ -1,64 +1,5 @@
 export const projects = [
   {
-    title: "Mobili",
-    slug: "mobili",
-    context: { fr: "Projet de soutenance", en: "Capstone project" },
-    stack: ["Node.js", "Express", "PostgreSQL", "Neon", "Prisma", "Docker", "GitHub Actions"],
-    devops: ["Docker", "GitHub Actions"],
-    description: {
-      fr: "Application web de réservation de billets de transport, réalisée comme projet de soutenance.",
-      en: "Web application for booking transport tickets, developed as a capstone project.",
-    },
-    details: {
-      need: {
-        fr: "Permettre aux voyageurs de rechercher un trajet et de réserver un billet, avec des outils dédiés aux agents et aux administrateurs.",
-        en: "Let travellers find a trip and book a ticket, with dedicated tools for agents and administrators.",
-      },
-      status: {
-        fr: "Le CV et les diagrammes UML du dépôt décrivent les parcours de réservation, paiement et billet électronique. Le dépôt contient aussi un flux de validation d’embarquement par QR code.",
-        en: "The CV and repository UML diagrams describe booking, payment, and e-ticket flows. The repository also contains a QR-code boarding validation flow.",
-      },
-      features: {
-        fr: [
-          "Parcours voyageur, agent et administrateur.",
-          "Recherche de trajet et réservation d’un siège; les tests API couvrent notamment les réservations authentifiées et les erreurs de conflit.",
-          "Paiement, génération de billet électronique et contrôle d’embarquement par QR code documentés dans les diagrammes UML.",
-        ],
-        en: [
-          "Traveller, agent, and administrator flows.",
-          "Trip search and seat booking; API tests cover authenticated bookings and conflict errors, among other cases.",
-          "Payment, e-ticket generation, and QR-code boarding validation are documented in the UML diagrams.",
-        ],
-      },
-      contribution: {
-        fr: "Le CV et les fichiers du dépôt ne précisent pas la répartition des tâches ni les modules réalisés individuellement.",
-        en: "The CV and repository files do not specify task ownership or which modules were implemented individually.",
-      },
-      architecture: {
-        fr: [
-          "Interface React avec Vite.",
-          "API REST Node.js et Express.",
-          "Données PostgreSQL (Neon) et accès via Prisma; environnement conteneurisé avec Docker.",
-        ],
-        en: [
-          "React interface built with Vite.",
-          "Node.js and Express REST API.",
-          "PostgreSQL (Neon) data accessed through Prisma; containerised with Docker.",
-        ],
-      },
-      testing: {
-        fr: "Le CV cite Jest et Supertest. Le dépôt contient des tests API, et GitHub Actions lance les tests, le lint et la vérification du formatage; l’analyse SonarCloud est également prévue dans le workflow.",
-        en: "The CV lists Jest and Supertest. The repository contains API tests, and GitHub Actions runs tests, linting, and formatting checks; the workflow also includes a SonarCloud scan.",
-      },
-      deployment: {
-        fr: "Le workflow prévoit le déploiement du backend sur Render et indique un déploiement frontend via l’intégration Vercel. Le CV cite aussi Sentry et UptimeRobot pour le suivi. La démo publique liée répond actuellement.",
-        en: "The workflow deploys the backend to Render and identifies the Vercel integration for the frontend. The CV also lists Sentry and UptimeRobot for monitoring. The linked public demo currently responds.",
-      },
-    },
-    github: "https://github.com/silamakanK/mobili",
-    demo: "https://mobili-seven.vercel.app/",
-  },
-  {
     title: "NutriSmart",
     slug: "nutrismart",
     context: { fr: "Projet pédagogique · réalisé en binôme", en: "Academic project · built in a pair" },
@@ -132,61 +73,179 @@ export const projects = [
     title: "Streemi",
     slug: "streemi",
     context: { fr: "Projet scolaire · EEMI", en: "School project · EEMI" },
-    stack: ["Symfony", "PHP", "PostgreSQL", "Doctrine", "Docker"],
+    stack: ["Symfony 7", "PHP 8.3", "Doctrine", "PostgreSQL", "Google Gemini", "Docker", "GitHub Actions", "AWS EC2"],
     devops: ["Docker"],
     description: {
-      fr: "Plateforme de streaming de films et séries, développée avec Symfony et une base de données PostgreSQL.",
-      en: "Film and series streaming platform built with Symfony and a PostgreSQL database.",
+      fr: "Plateforme de streaming de films, séries et animés avec recommandations personnalisées et assistant IA.",
+      en: "Streaming platform for films, series, and anime, with personalised recommendations and an AI assistant.",
     },
     details: {
       need: {
-        fr: "Rassembler la découverte de films et séries et les fonctions de compte, de suivi et d’organisation des médias dans une plateforme de streaming.",
-        en: "Bring film and series discovery together with account, viewing-history, and media-organisation features in a streaming platform.",
+        fr: "Proposer une expérience de streaming personnalisée grâce à l’historique de visionnage et à un assistant IA.",
+        en: "Provide a personalised streaming experience through viewing history and an AI assistant.",
       },
       status: {
-        fr: "Le README décrit un projet scolaire à l’EEMI et un environnement de développement local avec PostgreSQL et Mailpit sous Docker. Aucune démo publique n’est référencée.",
-        en: "The README describes an EEMI school project and a local development setup with PostgreSQL and Mailpit in Docker. No public demo is listed.",
+        fr: "Plateforme de streaming développée à l’EEMI et déployée sur AWS EC2 avec intégration et déploiement continus.",
+        en: "Streaming platform developed at EEMI and deployed on AWS EC2 with continuous integration and deployment.",
       },
       features: {
         fr: [
           "Inscription, connexion, déconnexion et réinitialisation de mot de passe.",
-          "Catalogue de films et séries, navigation par genre et recherche par titre.",
-          "Commentaires avec modération, playlists et historique de visionnage.",
-          "Profil utilisateur, abonnements HD/4K et interface d’administration des médias, utilisateurs, catégories et commentaires.",
+          "Recommandations personnalisées selon l’historique de visionnage.",
+          "Assistant IA connecté à l’API Google Gemini.",
+          "Connexion Google OAuth 2.0 et back-office d’administration.",
+          "Plus de 100 tests PHPUnit et déploiement automatisé sur AWS EC2 via CI/CD.",
         ],
         en: [
           "Sign-up, sign-in, sign-out, and password reset.",
-          "Film and series catalogue, genre browsing, and title search.",
-          "Moderated comments, playlists, and viewing history.",
-          "User profile, HD/4K subscriptions, and an admin interface for media, users, categories, and comments.",
+          "Personalised recommendations based on viewing history.",
+          "AI assistant connected to the Google Gemini API.",
+          "Google OAuth 2.0 sign-in and administration back office.",
+          "More than 100 PHPUnit tests and automated deployment to AWS EC2 through CI/CD.",
         ],
       },
       contribution: {
-        fr: "Le CV et le README décrivent le projet et sa stack, sans préciser les tâches réalisées individuellement.",
-        en: "The CV and README describe the project and its stack but do not specify individual task ownership.",
+        fr: "Développement de la plateforme, de ses recommandations et de son assistant IA, ainsi que de son pipeline de déploiement.",
+        en: "Developed the platform, its recommendations and AI assistant, and its deployment pipeline.",
       },
       architecture: {
         fr: [
-          "Application serveur Symfony 7 et PHP 8.3 avec vues Twig.",
-          "Doctrine relie les entités et repositories à PostgreSQL 16.",
-          "Docker Compose lance PostgreSQL et Mailpit pour le développement local; Tailwind CSS est utilisé pour le style.",
+          "Symfony 7 et PHP 8.3 avec Doctrine et PostgreSQL.",
+          "Google Gemini alimente l’assistant IA; Google OAuth 2.0 gère la connexion.",
+          "Docker, GitHub Actions et AWS EC2 pour la conteneurisation et le déploiement.",
         ],
         en: [
-          "Symfony 7 and PHP 8.3 server application with Twig views.",
-          "Doctrine connects entities and repositories to PostgreSQL 16.",
-          "Docker Compose runs PostgreSQL and Mailpit for local development; Tailwind CSS handles styling.",
+          "Symfony 7 and PHP 8.3 with Doctrine and PostgreSQL.",
+          "Google Gemini powers the AI assistant; Google OAuth 2.0 handles sign-in.",
+          "Docker, GitHub Actions, and AWS EC2 provide containerisation and deployment.",
         ],
       },
       testing: {
-        fr: "Le dépôt inclut PHPUnit comme dépendance de développement, mais les sources consultées ne contiennent qu’un bootstrap de tests, sans cas de test repéré. Aucun workflow CI n’est référencé dans le dépôt consulté.",
-        en: "The repository includes PHPUnit as a development dependency, but the inspected test sources contain only a bootstrap and no test cases were found. No CI workflow was found in the inspected repository.",
+        fr: "Plus de 100 tests automatisés PHPUnit couvrent la plateforme.",
+        en: "More than 100 automated PHPUnit tests cover the platform.",
       },
       deployment: {
-        fr: "Le README documente Docker Compose pour l’environnement local, les migrations Doctrine et le chargement de données de test. Il ne documente pas d’hébergement ni de déploiement public.",
-        en: "The README documents Docker Compose for local development, Doctrine migrations, and loading fixture data. It does not document public hosting or deployment.",
+        fr: "CI/CD GitHub Actions avec déploiement automatisé sur AWS EC2.",
+        en: "GitHub Actions CI/CD with automated deployment to AWS EC2.",
       },
     },
+    image: "/projects/streemi/screenshot.png",
+    imageAlt: {
+      fr: "Capture de l’accueil de Streemi, plateforme de streaming de films, séries et animés.",
+      en: "Screenshot of the Streemi home page, a streaming platform for films, series, and anime.",
+    },
+    imageCaption: {
+      fr: "Aperçu de l’interface Streemi fourni par Silamakan.",
+      en: "Preview of the Streemi interface provided by Silamakan.",
+    },
     github: "https://github.com/silamakanK/streemi",
+    demo: "https://15-224-8-36.sslip.io",
+    demoLabel: { fr: "Voir le site", en: "View site" },
+  },
+  {
+    title: "Bereta",
+    slug: "bereta",
+    context: { fr: "Application de gestion associative", en: "Association management application" },
+    stack: ["Angular 21", "Java 21", "Spring Boot 3.5", "PostgreSQL", "Flyway", "Gradle", "GitHub Actions"],
+    description: {
+      fr: "Application web de gestion des cotisations d’associations : caisses principales et locales, campagnes, membres et paiements.",
+      en: "Web application for managing association contributions: main and local funds, campaigns, members, and payments.",
+    },
+    details: {
+      need: {
+        fr: "Centraliser la gestion des associations, des caisses, des campagnes de cotisation et des paiements.",
+        en: "Bring association, fund, contribution campaign, and payment management into one place.",
+      },
+      status: {
+        fr: "Application déployée, avec interface Angular et API Spring Boot connectée à PostgreSQL.",
+        en: "Deployed application with an Angular interface and a Spring Boot API connected to PostgreSQL.",
+      },
+      features: {
+        fr: [
+          "Gestion de plusieurs associations et de leurs caisses principales et locales.",
+          "Suivi des membres, campagnes de cotisation et paiements.",
+          "Tableau de bord de synthèse des cotisations reçues, restantes et enregistrées.",
+          "Contrôle des accès selon le rôle et l’association active.",
+        ],
+        en: [
+          "Manage multiple associations and their main and local funds.",
+          "Track members, contribution campaigns, and payments.",
+          "Dashboard summarising received, outstanding, and recorded contributions.",
+          "Access control based on role and active association.",
+        ],
+      },
+      architecture: {
+        fr: [
+          "Application frontend Angular 21.",
+          "API backend Java 21 avec Spring Boot 3.5 et Gradle.",
+          "PostgreSQL avec migrations de schéma Flyway.",
+        ],
+        en: [
+          "Angular 21 frontend application.",
+          "Java 21 backend API with Spring Boot 3.5 and Gradle.",
+          "PostgreSQL with Flyway schema migrations.",
+        ],
+      },
+      testing: {
+        fr: "Le dépôt fournit des tests backend via Gradle et des tests frontend Angular avec couverture, ainsi qu’un workflow CI GitHub Actions.",
+        en: "The repository provides Gradle backend tests and Angular frontend tests with coverage, plus a GitHub Actions CI workflow.",
+      },
+      deployment: {
+        fr: "Démo en ligne déployée sur Vercel.",
+        en: "Live demo deployed on Vercel.",
+      },
+    },
+    image: "/projects/bereta/screenshot.png",
+    imageAlt: {
+      fr: "Capture du tableau de bord Bereta avec suivi des caisses, cotisations, campagnes et membres.",
+      en: "Screenshot of the Bereta dashboard showing funds, contributions, campaigns, and members.",
+    },
+    imageCaption: {
+      fr: "Aperçu du tableau de bord Bereta fourni par Silamakan.",
+      en: "Preview of the Bereta dashboard provided by Silamakan.",
+    },
+    github: "https://github.com/silamakanK/bereta",
+    demo: "https://bereta-frontend.vercel.app/",
+    demoLabel: { fr: "Voir la démo", en: "View demo" },
+  },
+  {
+    title: "Mobili",
+    slug: "mobili",
+    context: { fr: "Projet de soutenance", en: "Capstone project" },
+    stack: ["React", "Node.js", "Express", "PostgreSQL", "Neon", "Prisma", "Docker", "GitHub Actions", "SonarCloud", "Sentry"],
+    devops: ["Docker", "GitHub Actions"],
+    description: {
+      fr: "Application web de réservation de billets de transport, réalisée comme projet de soutenance.",
+      en: "Web application for booking transport tickets, developed as a capstone project.",
+    },
+    details: {
+      need: {
+        fr: "Permettre aux voyageurs de rechercher un trajet et de réserver un billet, avec des outils dédiés aux agents et aux administrateurs.",
+        en: "Let travellers find a trip and book a ticket, with dedicated tools for agents and administrators.",
+      },
+      status: {
+        fr: "Application de réservation avec parcours voyageur, agent et administrateur.",
+        en: "Booking application with traveller, agent, and administrator flows.",
+      },
+      features: {
+        fr: ["Parcours voyageur, agent et administrateur.", "Recherche de trajet et réservation de siège.", "Tests Jest / Supertest, analyse SonarCloud et suivi Sentry."],
+        en: ["Traveller, agent, and administrator flows.", "Trip search and seat booking.", "Jest / Supertest tests, SonarCloud analysis, and Sentry monitoring."],
+      },
+      architecture: {
+        fr: ["Interface React.", "API REST Node.js et Express.", "PostgreSQL via Prisma, avec Docker."],
+        en: ["React interface.", "Node.js and Express REST API.", "PostgreSQL through Prisma, with Docker."],
+      },
+      testing: {
+        fr: "GitHub Actions lance les tests automatisés et l’analyse SonarCloud; Sentry est utilisé pour le suivi.",
+        en: "GitHub Actions runs automated tests and SonarCloud analysis; Sentry is used for monitoring.",
+      },
+      deployment: {
+        fr: "Déploiement documenté sur Render et Vercel.",
+        en: "Deployment documented on Render and Vercel.",
+      },
+    },
+    github: "https://github.com/silamakanK/mobili",
+    demo: "https://mobili-seven.vercel.app/",
   },
   {
     title: "PayApp",
@@ -209,3 +268,10 @@ export const projects = [
     github: "https://github.com/silamakanK/shapeofyou",
   },
 ];
+
+const featuredOrder = ["streemi", "bereta", "nutrismart", "mobili"];
+projects.sort((a, b) => {
+  const aOrder = featuredOrder.indexOf(a.slug);
+  const bOrder = featuredOrder.indexOf(b.slug);
+  return (aOrder < 0 ? featuredOrder.length : aOrder) - (bOrder < 0 ? featuredOrder.length : bOrder);
+});

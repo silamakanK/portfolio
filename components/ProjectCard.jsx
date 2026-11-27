@@ -13,7 +13,7 @@ const gradients = [
 
 export default function ProjectCard({ project, index, headingLevel = 3 }) {
   const { locale, content } = useTranslations();
-  const { title, slug, context, stack, description, github, image, imageAlt } = project;
+  const { title, slug, context, stack, description, github, demo, demoLabel, image, imageAlt } = project;
   const gradient = gradients[index % gradients.length];
   const copy = content.projectCard;
   const Heading = `h${headingLevel}`;
@@ -84,6 +84,18 @@ export default function ProjectCard({ project, index, headingLevel = 3 }) {
             <FiGithub aria-hidden="true" size={17} />
             {copy.source}
           </a>
+          {demo && (
+            <a
+              href={demo}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex min-h-11 flex-1 items-center justify-center gap-2 rounded-full border px-4 py-2 text-sm font-semibold text-[var(--foreground)] transition hover:border-[var(--accent)]"
+              style={{ borderColor: "var(--border)", backgroundColor: "var(--panel-muted)" }}
+            >
+              {demoLabel?.[locale] ?? copy.viewSite}
+              <FiArrowUpRight aria-hidden="true" size={16} />
+            </a>
+          )}
         </div>
       </div>
     </article>
@@ -101,6 +113,8 @@ ProjectCard.propTypes = {
       en: PropTypes.string.isRequired,
     }).isRequired,
     github: PropTypes.string.isRequired,
+    demo: PropTypes.string,
+    demoLabel: PropTypes.shape({ fr: PropTypes.string, en: PropTypes.string }),
     image: PropTypes.string,
     imageAlt: PropTypes.shape({ fr: PropTypes.string, en: PropTypes.string }),
   }).isRequired,

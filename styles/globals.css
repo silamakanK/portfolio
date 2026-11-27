@@ -43,8 +43,10 @@ body {
   transition: background 0.3s ease, color 0.3s ease;
 }
 
-a {
-  color: inherit;
+@layer base {
+  a {
+    color: inherit;
+  }
 }
 
 :focus-visible {

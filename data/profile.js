@@ -16,13 +16,13 @@ export const profile = {
     en: "Bac+5 Graduate · EEMI Paris",
   },
   availability: {
-    fr: "Ouvert aux opportunités professionnelles · Disponible immédiatement pour un stage, un CDI ou un CDD",
-    en: "Open to professional opportunities · Available immediately for an internship, permanent or fixed-term contract",
+    fr: "Recherche un CDI · Disponible immédiatement · Paris / Île-de-France",
+    en: "Seeking a permanent role · Available immediately · Paris / Île-de-France",
   },
   experiences: [
     {
       company: "Wave Transport",
-      period: { fr: "Juillet — Septembre 2026", en: "July — September 2026" },
+      period: { fr: "Juillet 2026 — Octobre 2026", en: "July 2026 — October 2026" },
       role: { fr: "Développeur Full Stack", en: "Full-Stack Developer" },
       type: { fr: "Stage", en: "Internship" },
       summary: {
@@ -48,9 +48,9 @@ export const profile = {
     },
     {
       company: "Akilee",
-      period: { fr: "Mai — Novembre 2025", en: "May — November 2025" },
+      period: { fr: "Mai 2025 — Novembre 2025", en: "May 2025 — November 2025" },
       role: { fr: "Développeur Backend Ruby on Rails", en: "Backend Ruby on Rails Developer" },
-      type: { fr: "Stage", en: "Internship" },
+      type: { fr: "Expérience professionnelle", en: "Professional experience" },
       summary: {
         fr: "Conception et sécurisation d’API REST consommées par une application frontend React, tests unitaires avec RSpec et collaboration en Agile Scrum.",
         en: "Designed and secured REST APIs consumed by a React frontend, wrote unit tests with RSpec, and collaborated in an Agile Scrum team.",
@@ -74,9 +74,9 @@ export const profile = {
     },
     {
       company: "Soelog",
-      period: { fr: "Mars — Septembre 2024", en: "March — September 2024" },
+      period: { fr: "Mars 2024 — Septembre 2024", en: "March 2024 — September 2024" },
       role: { fr: "Développeur Full Stack", en: "Full-Stack Developer" },
-      type: { fr: "Stage", en: "Internship" },
+      type: { fr: "Expérience professionnelle", en: "Professional experience" },
       summary: {
         fr: "Développement de fonctionnalités full stack, optimisation SQL et cache Redis (réduction de 40 % des temps de chargement) et intégration de services tiers via API REST.",
         en: "Built full-stack features, optimised SQL and Redis caching (reducing load times by 40%), and integrated third-party services through REST APIs.",
@@ -96,6 +96,30 @@ export const profile = {
       technologies: {
         fr: ["PHP", "JavaScript", "HTML5", "CSS3", "SQL", "Redis", "API REST"],
         en: ["PHP", "JavaScript", "HTML5", "CSS3", "SQL", "Redis", "REST API"],
+      },
+    },
+    {
+      company: "HeberSenegal",
+      period: { fr: "Août 2022 — Février 2024", en: "August 2022 — February 2024" },
+      role: { fr: "Développeur Web", en: "Web Developer" },
+      type: { fr: "Expérience professionnelle", en: "Professional experience" },
+      summary: {
+        fr: "Conception, livraison et maintenance de sites web sur mesure pour des clients, avec rédaction de documentation technique.",
+        en: "Designed, delivered, and maintained custom websites for clients, and wrote technical documentation.",
+      },
+      contributions: {
+        fr: [
+          "Conception, livraison et maintenance de sites web sur mesure pour des clients.",
+          "Rédaction de documentation technique pour faciliter le suivi et la maintenance.",
+        ],
+        en: [
+          "Designed, delivered, and maintained custom websites for clients.",
+          "Wrote technical documentation to support ongoing maintenance.",
+        ],
+      },
+      technologies: {
+        fr: ["PHP", "JavaScript", "HTML5/CSS3", "MySQL"],
+        en: ["PHP", "JavaScript", "HTML5/CSS3", "MySQL"],
       },
     },
   ],

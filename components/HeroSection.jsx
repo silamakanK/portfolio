@@ -1,10 +1,11 @@
 import Image from "next/image";
 import Link from "next/link";
 import { FiArrowRight, FiDownload } from "react-icons/fi";
+import { profile } from "@/data/profile";
 import { useTranslations } from "@/context/LocaleContext";
 
 export default function HeroSection() {
-  const { content } = useTranslations();
+  const { content, locale } = useTranslations();
   const { hero } = content;
 
   return (
@@ -44,7 +45,7 @@ export default function HeroSection() {
           </Link>
           <a
             href="/cv.pdf"
-            download="Silamakan-KAMISSOKO-CV.pdf"
+            download="CV_Silamakan_KAMISSOKO.pdf"
             className="inline-flex w-full items-center justify-center gap-2 rounded-full border px-5 py-3 text-sm font-semibold text-[var(--foreground)] transition hover:border-[var(--accent)] sm:w-auto"
             style={{ borderColor: "var(--border)" }}
           >
@@ -66,19 +67,7 @@ export default function HeroSection() {
             className="rounded-full border px-3 py-1"
             style={{ borderColor: "var(--border)" }}
           >
-            {hero.locationTag}
-          </span>
-          <span
-            className="rounded-full border px-3 py-1"
-            style={{ borderColor: "var(--border)" }}
-          >
-            {hero.rhythmTag}
-          </span>
-          <span
-            className="rounded-full border px-3 py-1"
-            style={{ borderColor: "var(--border)" }}
-          >
-            {hero.availabilityTag}
+            {profile.availability[locale]}
           </span>
         </div>
       </div>

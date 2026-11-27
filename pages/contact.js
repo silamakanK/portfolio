@@ -198,6 +198,7 @@ export default function Contact() {
                 <li key={label}>
                   <a
                     href={href}
+                    aria-label={label}
                     target={isExternal ? "_blank" : undefined}
                     rel={isExternal ? "noopener noreferrer" : undefined}
                     className="flex min-w-0 items-center gap-3 rounded-2xl border px-4 py-3 text-sm text-[var(--muted)] transition hover:border-[var(--accent)] hover:text-[var(--foreground)]"
@@ -229,6 +230,7 @@ export default function Contact() {
               <a
                 key={label}
                 href={href}
+                aria-label={label}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex min-w-0 items-center gap-3 rounded-2xl border px-4 py-3 text-sm text-[var(--muted)] transition hover:border-[var(--accent)] hover:text-[var(--foreground)]"

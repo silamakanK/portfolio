@@ -164,7 +164,7 @@ export default function ProjectDetails({ slug }) {
               rel="noopener noreferrer"
               className="inline-flex min-h-11 items-center justify-center gap-2 rounded-full bg-[var(--accent)] px-5 py-3 text-sm font-semibold text-white transition hover:shadow-lg hover:shadow-[var(--accent)]/30"
             >
-              {copy.demo}
+              {project.demoLabel?.[locale] ?? copy.demo}
               <FiExternalLink aria-hidden="true" size={15} />
             </a>
           ) : (

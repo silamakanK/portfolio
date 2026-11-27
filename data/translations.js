@@ -18,12 +18,12 @@ export const translations = {
     },
     metadata: {
       home: {
-        title: "Silamakan KAMISSOKO — Développeur Full Stack | Portfolio",
-        description: "Développeur Full Stack diplômé de l’EEMI Paris. Découvrez son parcours, ses stages, ses projets web et ses compétences.",
+        title: "Silamakan KAMISSOKO – Développeur Full Stack React / Node.js / Ruby on Rails",
+        description: "Développeur Full Stack diplômé de l’EEMI Paris, spécialisé en React, Node.js et Ruby on Rails. Recherche un CDI à Paris / Île-de-France.",
       },
       about: {
         title: "À propos — Développeur Full Stack | Silamakan KAMISSOKO",
-        description: "Parcours professionnel, stages, formations et langues de Silamakan KAMISSOKO, Développeur Full Stack diplômé de l’EEMI Paris.",
+        description: "Parcours professionnel, formations et langues de Silamakan KAMISSOKO, Développeur Full Stack React, Node.js et Ruby on Rails.",
       },
       projects: {
         title: "Projets web — Développeur Full Stack | Silamakan KAMISSOKO",
@@ -31,7 +31,7 @@ export const translations = {
       },
       contact: {
         title: "Contact — Développeur Full Stack | Silamakan KAMISSOKO",
-        description: "Contacter Silamakan KAMISSOKO, Développeur Full Stack diplômé de l’EEMI Paris et ouvert aux opportunités professionnelles.",
+        description: "Contacter Silamakan KAMISSOKO, Développeur Full Stack React, Node.js et Ruby on Rails, disponible immédiatement pour un CDI à Paris.",
       },
       notFound: {
         title: "Page introuvable — Développeur Full Stack | Silamakan KAMISSOKO",
@@ -42,17 +42,14 @@ export const translations = {
       projectDetailSuffix: "Projet Full Stack | Silamakan KAMISSOKO",
     },
     hero: {
-      badge: "Ouvert aux opportunités professionnelles",
-      role: "Développeur Full Stack",
+      badge: "Ouvert aux opportunités en CDI",
+      role: "Développeur Full Stack React · Node.js · Ruby on Rails",
       name: profile.name,
       description:
-        "Développeur Full Stack diplômé d’un Bac+5 à l’EEMI Paris, je conçois des applications web, des API REST et des solutions métier. Mes expériences et mes projets associent développement, bases de données SQL, tests automatisés et déploiement. Ouvert à de nouvelles opportunités professionnelles.",
+        "Diplômé d'un Bac+5 (EEMI Paris), je conçois des API REST et des interfaces React, avec tests automatisés, CI/CD et déploiement cloud (Docker, AWS).",
       ctaProjects: "Voir mes projets",
       ctaCv: "Télécharger mon CV",
       ctaContact: "Me contacter",
-      locationTag: "Paris, Île-de-France",
-      rhythmTag: "Stage, CDI ou CDD",
-      availabilityTag: "Disponible immédiatement",
       portraitRole: "Développeur Full Stack",
       portraitDegree: profile.degree.fr,
     },
@@ -60,12 +57,12 @@ export const translations = {
       skills: {
         title: "Compétences principales",
         description:
-          "Des compétences reliées aux projets et stages où elles sont utilisées. Les autres technologies listées dans le CV restent identifiées séparément.",
+          "Compétences mobilisées dans des projets et expériences professionnelles, des API aux interfaces et au déploiement.",
       },
       experiences: {
         title: "Expériences professionnelles",
         intro:
-          "Trois stages en développement full stack et backend, présentés avec leurs dates et technologies respectives.",
+          "Plusieurs expériences en entreprise en développement web, full stack et backend, avec leurs dates et technologies.",
         technologiesLabel: "Technologies",
         cta: "Voir tout mon parcours",
       },
@@ -78,7 +75,7 @@ export const translations = {
       contact: {
         title: "Un projet ou une opportunité ?",
         description:
-          "Je suis ouvert aux échanges autour d’un poste, d’un stage ou d’un projet web. Contactez-moi pour en discuter.",
+          "Je recherche un CDI et suis disponible immédiatement à Paris / Île-de-France. Contactez-moi pour échanger.",
         cta: "Échanger avec moi",
       },
     },
@@ -89,14 +86,15 @@ export const translations = {
         databases: "Données",
         quality: "Tests & Qualité",
         devops: "Déploiement & outils projet",
+        ai: "IA & intégrations",
       },
-      additionalTitle: "Autres technologies mentionnées dans le CV",
-      additionalDescription:
-        "Java / Spring Boot, Angular, Laravel, Kubernetes et Ansible apparaissent dans le CV ; aucun contexte de projet ou de stage n’est précisé ici.",
+      additionalTitle: "Autres",
+      additionalDescription: "",
     },
     projectCard: {
       source: "Code source",
       viewProject: "Voir le projet",
+      viewSite: "Voir le site",
       previewUnavailable: "Aperçu du projet indisponible",
     },
     projectDetail: {
@@ -131,7 +129,7 @@ export const translations = {
       },
       paragraphs: [
         "Je suis Silamakan KAMISSOKO, développeur Full Stack diplômé d’un Bac+5 à l’EEMI Paris. J’aime concevoir des applications web utiles et fiables, des API aux bases de données et aux interfaces utilisateur.",
-        "Mon expérience professionnelle comprend des stages chez Wave Transport, Akilee et Soelog. Mes projets personnels et académiques m’ont également permis de travailler sur les tests automatisés, les pipelines CI/CD et le suivi d’applications déployées.",
+        "J’ai acquis de l’expérience chez Wave Transport, Akilee, Soelog et HeberSenegal. Mes projets m’ont également permis de travailler sur les tests automatisés, les pipelines CI/CD et le suivi d’applications déployées.",
       ],
       contactCard: {
         title: "Coordonnées",
@@ -163,7 +161,9 @@ export const translations = {
         title: "Langues",
         items: [
           { name: "Français", level: "Langue maternelle" },
-          { name: "Anglais", level: "B2 · Intermédiaire" },
+          { name: "Anglais", level: "B2 (professionnel)" },
+          { name: "Bambara", level: "Courant" },
+          { name: "Soninké", level: "Courant" },
         ],
       },
       values: {
@@ -197,7 +197,7 @@ export const translations = {
     contact: {
       title: "Contactez-moi",
       intro:
-        "Développeur Full Stack diplômé de l’EEMI Paris, je suis ouvert aux opportunités professionnelles et disponible pour un stage, un CDI ou un CDD. Parlons de votre recrutement ou de votre besoin produit.",
+        "Développeur Full Stack React, Node.js et Ruby on Rails, diplômé de l’EEMI Paris, je recherche un CDI et suis disponible immédiatement à Paris / Île-de-France.",
       form: {
         nameLabel: "Nom",
         namePlaceholder: "Votre nom",
@@ -215,7 +215,7 @@ export const translations = {
       asideDescription:
         "Pour une opportunité Full Stack ou une question sur mes projets, contactez-moi par le canal qui vous convient.",
       socials: {
-        email: "Email",
+        email: "Envoyer un e-mail",
         phone: "Téléphone",
         location: "Localisation",
         whatsapp: "Écrire sur WhatsApp",
@@ -228,9 +228,6 @@ export const translations = {
         senderLabel: "Expéditeur",
         emailLabel: "Email",
       },
-    },
-    footer: {
-      message: "Portfolio conçu avec Next.js & TailwindCSS — © 2026 Silamakan K.",
     },
     toggles: {
       theme: {
@@ -261,12 +258,12 @@ export const translations = {
     },
     metadata: {
       home: {
-        title: "Silamakan KAMISSOKO — Full-Stack Developer | Portfolio",
-        description: "Full-Stack Developer with a degree from EEMI Paris. Explore his experience, internships, web projects, and skills.",
+        title: "Silamakan KAMISSOKO – Full-Stack Developer React / Node.js / Ruby on Rails",
+        description: "EEMI Paris graduate building React interfaces and REST APIs with Node.js and Ruby on Rails. Seeking a permanent role in Paris.",
       },
       about: {
         title: "About — Full-Stack Developer | Silamakan KAMISSOKO",
-        description: "Professional experience, internships, education, and languages of Silamakan KAMISSOKO, an EEMI Paris Full-Stack Developer.",
+        description: "Professional experience, education, and languages of Silamakan KAMISSOKO, a React, Node.js, and Ruby on Rails Full-Stack Developer.",
       },
       projects: {
         title: "Web Projects — Full-Stack Developer | Silamakan KAMISSOKO",
@@ -274,7 +271,7 @@ export const translations = {
       },
       contact: {
         title: "Contact — Full-Stack Developer | Silamakan KAMISSOKO",
-        description: "Contact Silamakan KAMISSOKO, an EEMI Paris Full-Stack Developer open to professional opportunities.",
+        description: "Contact Silamakan KAMISSOKO, a React, Node.js, and Ruby on Rails Full-Stack Developer available immediately for a permanent role in Paris.",
       },
       notFound: {
         title: "Page Not Found — Full-Stack Developer | Silamakan KAMISSOKO",
@@ -285,17 +282,14 @@ export const translations = {
       projectDetailSuffix: "Full-Stack Project | Silamakan KAMISSOKO",
     },
     hero: {
-      badge: "Open to professional opportunities",
-      role: "Full-Stack Developer",
+      badge: "Open to permanent roles",
+      role: "Full-Stack Developer React · Node.js · Ruby on Rails",
       name: profile.name,
       description:
-        "I’m a Full-Stack Developer with a Bac+5 degree from EEMI Paris. I build web applications, REST APIs, and business solutions. My experience and projects combine software development, SQL databases, automated testing, and deployment. I’m open to new professional opportunities.",
+        "EEMI Paris graduate (Bac+5), I build REST APIs and React interfaces with automated tests, CI/CD, and cloud deployment (Docker, AWS).",
       ctaProjects: "View my projects",
       ctaCv: "Download my CV",
       ctaContact: "Get in touch",
-      locationTag: "Paris, Île-de-France",
-      rhythmTag: "Internship, permanent or fixed-term",
-      availabilityTag: "Available immediately",
       portraitRole: "Full-Stack Developer",
       portraitDegree: profile.degree.en,
     },
@@ -303,12 +297,12 @@ export const translations = {
       skills: {
         title: "Core Skills",
         description:
-          "Skills are linked to the projects and internships where they are used. Other technologies listed on the CV are identified separately.",
+          "Skills applied across professional experience and projects, from APIs and interfaces to cloud deployment.",
       },
       experiences: {
         title: "Professional Experience",
         intro:
-          "Three full-stack and backend internships, each listed with its dates and technologies.",
+          "Several professional experiences in web, full-stack, and backend development, with dates and technologies.",
         technologiesLabel: "Technologies",
         cta: "Explore my journey",
       },
@@ -321,7 +315,7 @@ export const translations = {
       contact: {
         title: "A project or opportunity?",
         description:
-          "I’m open to conversations about a role, internship, or web project. Get in touch and let’s talk.",
+          "I’m seeking a permanent role and available immediately in Paris / Île-de-France. Get in touch to talk.",
         cta: "Contact me",
       },
     },
@@ -332,14 +326,15 @@ export const translations = {
         databases: "Data",
         quality: "Testing & Quality",
         devops: "Deployment & project tools",
+        ai: "AI & integrations",
       },
-      additionalTitle: "Other technologies listed on the CV",
-      additionalDescription:
-        "Java / Spring Boot, Angular, Laravel, Kubernetes, and Ansible appear on the CV; no project or internship context is specified here.",
+      additionalTitle: "Other",
+      additionalDescription: "",
     },
     projectCard: {
       source: "Source code",
       viewProject: "View project",
+      viewSite: "View site",
       previewUnavailable: "Project preview unavailable",
     },
     projectDetail: {
@@ -374,7 +369,7 @@ export const translations = {
       },
       paragraphs: [
         "I’m Silamakan KAMISSOKO, a Full-Stack Developer with a Bac+5 degree from EEMI Paris. I enjoy building useful, reliable web applications and working across APIs, databases, and user interfaces.",
-        "My professional experience includes internships at Wave Transport, Akilee, and Soelog. My personal and academic projects have also given me experience with automated testing, CI/CD, and monitoring deployed applications.",
+        "I have gained experience at Wave Transport, Akilee, Soelog, and HeberSenegal. My projects have also given me experience with automated testing, CI/CD, and monitoring deployed applications.",
       ],
       contactCard: {
         title: "Contact details",
@@ -406,7 +401,9 @@ export const translations = {
         title: "Languages",
         items: [
           { name: "French", level: "Native" },
-          { name: "English", level: "B2 · Intermediate" },
+          { name: "English", level: "B2 (professional)" },
+          { name: "Bambara", level: "Fluent" },
+          { name: "Soninké", level: "Fluent" },
         ],
       },
       values: {
@@ -440,7 +437,7 @@ export const translations = {
     contact: {
       title: "Get in Touch",
       intro:
-        "I’m an EEMI Paris Full-Stack Developer, open to professional opportunities and available for an internship, permanent or fixed-term role. Let’s talk about your hiring needs or product.",
+        "I’m an EEMI Paris graduate, focused on React, Node.js, and Ruby on Rails. I’m seeking a permanent role and available immediately in Paris / Île-de-France.",
       form: {
         nameLabel: "Name",
         namePlaceholder: "Your name",
@@ -470,9 +467,6 @@ export const translations = {
         senderLabel: "Sender",
         emailLabel: "Email",
       },
-    },
-    footer: {
-      message: "Portfolio built with Next.js & TailwindCSS — © 2026 Silamakan K.",
     },
     toggles: {
       theme: {

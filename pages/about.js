@@ -89,9 +89,9 @@ export default function About() {
                     </p>
                   </div>
                   <div className="mt-5">
-                    <h4 className="text-sm font-semibold text-[var(--foreground)]">
+                    <h3 className="text-sm font-semibold text-[var(--foreground)]">
                       {about.experience.technologies}
-                    </h4>
+                    </h3>
                     <ul className="mt-2 flex flex-wrap gap-2">
                       {experience.technologies[locale].map((technology) => (
                         <li
@@ -105,9 +105,9 @@ export default function About() {
                     </ul>
                   </div>
                   <div className="mt-5">
-                    <h4 className="text-sm font-semibold text-[var(--foreground)]">
+                    <h3 className="text-sm font-semibold text-[var(--foreground)]">
                       {about.experience.contributions}
-                    </h4>
+                    </h3>
                     <ul className="mt-2 list-disc space-y-2 pl-5 text-sm leading-relaxed text-[var(--muted)]">
                       {experience.contributions[locale].map((contribution) => (
                         <li key={contribution}>{contribution}</li>
@@ -198,7 +198,7 @@ export default function About() {
           <p className="mt-3 text-sm text-[var(--muted)]">{about.cv.description}</p>
           <a
             href="/cv.pdf"
-            download="Silamakan-KAMISSOKO-CV.pdf"
+            download="CV_Silamakan_KAMISSOKO.pdf"
             className="mt-5 inline-flex items-center gap-2 rounded-full bg-[var(--accent)] px-6 py-3 text-sm font-semibold text-white transition hover:shadow-lg hover:shadow-[var(--accent)]/30"
           >
             {about.cv.cta}

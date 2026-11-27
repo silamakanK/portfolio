@@ -3,24 +3,10 @@ import Link from "next/link";
 import {
   SiReact,
   SiNextdotjs,
-  SiAngular,
-  SiHtml5,
-  SiCss3,
-  SiJavascript,
-  SiTypescript,
   SiNodedotjs,
-  SiSpring,
   SiRubyonrails,
-  SiSymfony,
-  SiLaravel,
-  SiPhp,
   SiPostgresql,
   SiDocker,
-  SiKubernetes,
-  SiAnsible,
-  SiRender,
-  SiSentry,
-  SiGit,
 } from "react-icons/si";
 import { FiSettings } from "react-icons/fi";
 import { skills, additionalSkills } from "@/data/skills";
@@ -29,24 +15,10 @@ import { useTranslations } from "@/context/LocaleContext";
 const iconMap = {
   React: SiReact,
   "Next.js": SiNextdotjs,
-  Angular: SiAngular,
-  HTML5: SiHtml5,
-  CSS3: SiCss3,
-  JavaScript: SiJavascript,
-  TypeScript: SiTypescript,
   "Node.js": SiNodedotjs,
-  "Java / Spring Boot": SiSpring,
   "Ruby on Rails": SiRubyonrails,
-  Symfony: SiSymfony,
-  Laravel: SiLaravel,
-  PHP: SiPhp,
   PostgreSQL: SiPostgresql,
   Docker: SiDocker,
-  Kubernetes: SiKubernetes,
-  Ansible: SiAnsible,
-  Render: SiRender,
-  Sentry: SiSentry,
-  Git: SiGit,
 };
 
 function SkillItem({ skill, locale }) {
@@ -135,9 +107,11 @@ export default function SkillsGrid() {
           <h3 className="text-sm font-semibold uppercase tracking-[0.14em] text-[var(--muted)]">
             {content.skills.additionalTitle}
           </h3>
-          <p className="mt-2 text-xs leading-relaxed text-[var(--muted)]">
-            {content.skills.additionalDescription}
-          </p>
+          {content.skills.additionalDescription && (
+            <p className="mt-2 text-xs leading-relaxed text-[var(--muted)]">
+              {content.skills.additionalDescription}
+            </p>
+          )}
           <ul className="mt-4 flex flex-wrap gap-2">
             {additionalSkills.map((name) => (
               <li
