@@ -1,3 +1,8 @@
-# Capture d’écran à fournir
+# Captures Mobili à fournir
 
-Placer une capture authentique de l’interface Mobili dans ce dossier sous le nom `screenshot.png` (ou `.jpg`). Format paysage recommandé : 1600 × 900 px.
+Déposer ici des captures réelles de l’application afin de remplacer les vignettes typographiques.
+
+- `cover.webp` — écran représentatif pour la carte projet, paysage, 1200 × 750 px.
+- `reservation.webp` — recherche et réservation d’un trajet, paysage, 1600 × 1000 px.
+- `mobile.webp` — parcours de réservation sur téléphone, portrait, 1080 × 1920 px.
+- `quality.webp` — rapport SonarCloud ou vue Sentry, paysage, 1600 × 1000 px (facultative).

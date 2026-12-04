@@ -1,11 +1,13 @@
+import "@fontsource-variable/inter/wght.css";
+import "@fontsource-variable/space-grotesk/wght.css";
 import "@/styles/globals.css";
 import Head from "next/head";
-import { Inter, Fira_Code } from "next/font/google";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { ThemeProvider } from "@/context/ThemeContext";
 import { LocaleProvider } from "@/context/LocaleContext";
 import { useTranslations } from "@/context/LocaleContext";
+import VercelAnalytics from "@/components/VercelAnalytics";
 
 function SkipLink() {
   const { content } = useTranslations();
@@ -20,18 +22,6 @@ function SkipLink() {
   );
 }
 
-const inter = Inter({
-  subsets: ["latin"],
-  variable: "--font-inter",
-  display: "swap",
-});
-
-const firaCode = Fira_Code({
-  subsets: ["latin"],
-  variable: "--font-fira",
-  display: "swap",
-});
-
 export default function App({ Component, pageProps }) {
   return (
     <>
@@ -41,15 +31,16 @@ export default function App({ Component, pageProps }) {
       <LocaleProvider>
         <ThemeProvider>
           <div
-            className={`${inter.variable} ${firaCode.variable} bg-[var(--background)] text-[var(--foreground)]`}
+            className="bg-[var(--background)] text-[var(--foreground)]"
           >
             <SkipLink />
             <Navbar />
-            <main id="main-content" tabIndex={-1} className="mx-auto min-h-screen w-full max-w-6xl px-4 pb-16 pt-28 font-sans md:px-8">
+            <main id="main-content" tabIndex={-1} className="container-page min-h-screen pb-16 pt-28 font-sans">
               <Component {...pageProps} />
             </main>
             <Footer />
           </div>
+          <VercelAnalytics />
         </ThemeProvider>
       </LocaleProvider>
     </>

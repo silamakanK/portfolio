@@ -1,89 +1,54 @@
 import Image from "next/image";
 import Link from "next/link";
 import { FiArrowRight, FiDownload } from "react-icons/fi";
-import { profile } from "@/data/profile";
 import { useTranslations } from "@/context/LocaleContext";
 
 export default function HeroSection() {
-  const { content, locale } = useTranslations();
+  const { content } = useTranslations();
   const { hero } = content;
 
   return (
-    <section className="grid min-w-0 gap-10 lg:grid-cols-[1.4fr_1fr] lg:items-center">
-      <div className="min-w-0 space-y-6 sm:space-y-8">
-        <span
-          className="animate-fade-up-1 block w-fit max-w-full whitespace-normal break-words rounded-full px-4 py-2 text-left text-xs font-medium uppercase leading-relaxed tracking-wider text-[var(--muted)]"
-          style={{
-            backgroundColor: "var(--panel-muted)",
-            maxWidth: "100%",
-            overflowWrap: "anywhere",
-            whiteSpace: "normal",
-          }}
-        >
+    <section className="grid items-center gap-8 lg:grid-cols-[1.35fr_.8fr] lg:gap-16">
+      <div className="min-w-0">
+        <p className="inline-flex min-h-11 items-center gap-2 rounded-full px-4 py-2 text-sm font-medium" style={{ color: "var(--success)", backgroundColor: "var(--success-bg)" }}>
+          <span className="h-2.5 w-2.5 rounded-full" style={{ backgroundColor: "var(--success-dot)" }} />
           {hero.badge}
-        </span>
-        <div className="animate-fade-up-2">
-          <h1
-            className="break-words font-semibold tracking-tight text-[var(--foreground)]"
-            style={{ overflowWrap: "anywhere" }}
-          >
-            <span className="block text-3xl md:text-4xl">{hero.role}</span>
-            <span className="mt-2 block text-4xl md:text-5xl">{hero.name}</span>
-          </h1>
-          <p className="mt-4 max-w-2xl text-base leading-relaxed text-[var(--muted)] sm:text-lg">
-            {hero.description}
-          </p>
+        </p>
+        <div className="mt-7 flex items-center gap-4 lg:hidden">
+          <div className="relative h-16 w-16 shrink-0 overflow-hidden rounded-full bg-[var(--panel-muted)]">
+            <Image src="/images/profile.jpg" alt="Portrait de Silamakan KAMISSOKO" fill sizes="64px" className="object-cover object-top" priority />
+          </div>
+          <div>
+            <p className="font-display text-lg font-semibold">{hero.name}</p>
+            <p className="text-sm text-[var(--subtle)]">{hero.role} · Bac+5</p>
+          </div>
         </div>
-
-        <div className="animate-fade-up-3 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-4">
-          <Link
-            href="/projects"
-            className="inline-flex w-full items-center justify-center gap-2 rounded-full bg-[var(--accent)] px-5 py-3 text-sm font-semibold text-white transition hover:shadow-lg hover:shadow-[var(--accent)]/40 sm:w-auto"
-          >
-            {hero.ctaProjects}
-            <FiArrowRight size={18} />
+        <h1 className="mt-7 max-w-[780px] font-display text-[38px] font-bold leading-[1.04] tracking-tight sm:text-5xl lg:mt-8 lg:text-[64px]">
+          {hero.headlineStart} <span className="text-[var(--accent)]">{hero.headlineAccent}</span>
+        </h1>
+        <p className="mt-6 max-w-2xl text-lg leading-relaxed text-[var(--muted)]">{hero.description}</p>
+        <div className="mt-7 flex flex-col gap-3 sm:flex-row">
+          <Link href="/projects" className="inline-flex min-h-12 items-center justify-center gap-3 rounded-xl bg-[var(--accent)] px-6 font-semibold text-white transition hover:brightness-95">
+            {hero.ctaProjects}<FiArrowRight aria-hidden="true" />
           </Link>
-          <a
-            href="/cv.pdf"
-            download="CV_Silamakan_KAMISSOKO.pdf"
-            className="inline-flex w-full items-center justify-center gap-2 rounded-full border px-5 py-3 text-sm font-semibold text-[var(--foreground)] transition hover:border-[var(--accent)] sm:w-auto"
-            style={{ borderColor: "var(--border)" }}
-          >
-            <FiDownload size={17} />
-            {hero.ctaCv}
-          </a>
-          <Link
-            href="/contact"
-            className="inline-flex w-full items-center justify-center gap-2 rounded-full border px-5 py-3 text-sm font-semibold text-[var(--foreground)] transition hover:border-[var(--accent)] sm:w-auto"
-            style={{ borderColor: "var(--border)" }}
-          >
+          <Link href="/contact" className="inline-flex min-h-12 items-center justify-center rounded-xl border px-6 font-semibold transition hover:border-[var(--accent)]" style={{ borderColor: "var(--foreground)" }}>
             {hero.ctaContact}
-            <FiArrowRight size={18} />
           </Link>
         </div>
-
-        <div className="animate-fade-up-4 flex flex-wrap gap-2 text-[0.65rem] font-medium uppercase tracking-[0.12em] text-[var(--muted)] sm:gap-3 sm:text-xs sm:tracking-widest">
-          <span
-            className="rounded-full border px-3 py-1"
-            style={{ borderColor: "var(--border)" }}
-          >
-            {profile.availability[locale]}
-          </span>
-        </div>
+        <dl className="mt-7 grid grid-cols-2 gap-4 border-t pt-5 sm:grid-cols-4" style={{ borderColor: "var(--border)" }}>
+          {hero.stats.map(([value, label]) => <div key={label}>
+            <dt className="font-display text-2xl font-bold sm:text-3xl">{value}</dt>
+            <dd className="mt-1 text-xs text-[var(--subtle)] sm:text-sm">{label}</dd>
+          </div>)}
+        </dl>
       </div>
-
-      <div className="animate-fade-up relative mx-auto h-64 w-64 overflow-hidden rounded-[2.5rem] border border-white/10 bg-gradient-to-br from-[var(--accent)]/30 via-transparent to-blue-900/40 shadow-2xl sm:h-72 sm:w-72">
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_20%_20%,rgba(59,130,246,0.2),transparent_60%),radial-gradient(circle_at_80%_0%,rgba(34,211,238,0.18),transparent_55%)]" />
-        <Image
-          src="/images/profile.jpg"
-          alt="Silamakan KAMISSOKO"
-          fill
-          sizes="288px"
-          className="object-cover object-top"
-        />
-        <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 to-transparent p-6">
-          <p className="text-sm font-semibold text-white">{hero.portraitRole}</p>
-          <p className="text-xs text-white/85">{hero.portraitDegree}</p>
+      <div className="relative mx-auto hidden aspect-[4/5] w-full max-w-[360px] overflow-visible rounded-[28px] bg-[var(--panel-muted)] lg:block">
+        <div className="absolute inset-0 overflow-hidden rounded-[28px]">
+          <Image src="/images/profile.jpg" alt="Portrait de Silamakan KAMISSOKO" fill sizes="360px" className="object-cover object-top" priority />
+        </div>
+        <div className="absolute -bottom-5 -left-8 flex items-center gap-3 rounded-2xl border p-3 shadow-xl" style={{ background: "var(--surface)", borderColor: "var(--border)" }}>
+          <span className="flex h-12 w-12 items-center justify-center rounded-xl text-lg font-bold text-white" style={{ background: "#8E2A1C" }}>S</span>
+          <span><span className="block text-xs text-[var(--subtle)]">{hero.portraitRole}</span><strong className="text-sm">{hero.portraitDegree}</strong></span>
         </div>
       </div>
     </section>

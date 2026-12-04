@@ -2,7 +2,7 @@ import { FiGithub, FiLinkedin, FiMail } from "react-icons/fi";
 import { useTranslations } from "@/context/LocaleContext";
 
 export default function Footer() {
-  const { content } = useTranslations();
+  const { content, locale } = useTranslations();
 
   const links = [
     {
@@ -27,9 +27,10 @@ export default function Footer() {
       className="border-t"
       style={{ backgroundColor: "var(--surface)", borderColor: "var(--border)" }}
     >
-      <div className="mx-auto flex w-full max-w-6xl flex-col gap-6 px-4 py-10 text-sm text-[var(--muted)] md:flex-row md:items-center md:justify-between md:px-8">
-        <p>© 2026 Silamakan KAMISSOKO</p>
-        <div className="flex items-center gap-4">
+      <div className="container-page flex flex-col gap-5 py-8 text-sm text-[var(--subtle)] md:flex-row md:items-center md:justify-between">
+        <p>© 2026 Silamakan Kamissoko</p>
+        <p>{locale === "fr" ? "Conçu et codé par moi · Next.js · Vercel" : "Designed and built by me · Next.js · Vercel"}</p>
+        <div className="flex items-center gap-3">
           {links.map(({ href, label, icon: Icon }) => (
             <a
               key={label}
@@ -38,7 +39,7 @@ export default function Footer() {
               title={label}
               target="_blank"
               rel="noopener noreferrer"
-              className="flex items-center gap-2 rounded-full border px-3 py-2 transition hover:border-[var(--accent)] hover:text-[var(--foreground)]"
+              className="flex h-11 w-11 items-center justify-center rounded-full border transition hover:border-[var(--accent)] hover:text-[var(--foreground)]"
               style={{ borderColor: "var(--border)", backgroundColor: "var(--panel-muted)" }}
             >
               <Icon aria-hidden="true" size={16} />

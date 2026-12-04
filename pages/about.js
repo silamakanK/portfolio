@@ -1,6 +1,7 @@
 import { profile } from "@/data/profile";
 import { useTranslations } from "@/context/LocaleContext";
 import PageMetadata from "@/components/PageMetadata";
+import { FiGithub, FiLinkedin } from "react-icons/fi";
 
 export default function About() {
   const { content, locale } = useTranslations();
@@ -38,13 +39,6 @@ export default function About() {
                 </a>
               </li>
               <li>
-                <span className="font-medium text-[var(--foreground)]">{about.contactCard.phoneLabel}</span>
-                <br />
-                <a href={profile.contact.phoneHref} className="hover:text-[var(--foreground)]">
-                  {profile.contact.phone}
-                </a>
-              </li>
-              <li>
                 <span className="font-medium text-[var(--foreground)]">{about.contactCard.locationLabel}</span>
                 <br />
                 {profile.contact.location[locale]}
@@ -55,6 +49,10 @@ export default function About() {
                 {profile.availability[locale]}
               </li>
             </ul>
+            <div className="mt-5 flex flex-wrap gap-3 border-t pt-4" style={{ borderColor: "var(--border)" }}>
+              <a href="https://linkedin.com/in/silamakan-kamissoko" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="inline-flex min-h-11 items-center gap-2 rounded-xl border px-3 font-medium" style={{ borderColor: "var(--border)" }}><FiLinkedin aria-hidden="true" /> LinkedIn</a>
+              <a href="https://github.com/silamakanK" target="_blank" rel="noopener noreferrer" aria-label="GitHub" className="inline-flex min-h-11 items-center gap-2 rounded-xl border px-3 font-medium" style={{ borderColor: "var(--border)" }}><FiGithub aria-hidden="true" /> GitHub</a>
+            </div>
           </aside>
         </section>
 
@@ -172,22 +170,6 @@ export default function About() {
               </li>
             ))}
           </ul>
-        </section>
-
-        <section className="space-y-6">
-          <h2 className="text-2xl font-semibold text-[var(--foreground)]">{about.values.title}</h2>
-          <div className="grid gap-6 md:grid-cols-3">
-            {about.values.items.map(({ title, description }) => (
-              <div
-                key={title}
-                className="rounded-3xl border p-6"
-                style={{ borderColor: "var(--border)", backgroundColor: "var(--panel)" }}
-              >
-                <h3 className="text-lg font-semibold text-[var(--foreground)]">{title}</h3>
-                <p className="mt-3 text-sm text-[var(--muted)]">{description}</p>
-              </div>
-            ))}
-          </div>
         </section>
 
         <section

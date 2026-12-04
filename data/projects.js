@@ -1,7 +1,85 @@
 export const projects = [
   {
+    title: "Sogo",
+    slug: "sogo",
+    context: { fr: "Personnel · 2026", en: "Personal · 2026" },
+    year: "2026",
+    featured: true,
+    status: "production",
+    color: "#8E2A1C",
+    tint: "#F3EDE6",
+    tags: ["react", "ruby-on-rails", "ai"],
+    stack: ["Rails 8", "React 19", "TypeScript", "PostgreSQL"],
+    stackFull: {
+      fr: {
+        "Back-end": ["Rails 8", "PostgreSQL", "Redis", "Sidekiq", "Action Cable"],
+        "Front-end": ["React 19", "TypeScript", "Vite", "TanStack Query", "PWA"],
+        "IA & DevOps": ["Gemini", "Docker", "GitHub Actions", "Sentry"],
+      },
+      en: {
+        "Back-end": ["Rails 8", "PostgreSQL", "Redis", "Sidekiq", "Action Cable"],
+        "Front-end": ["React 19", "TypeScript", "Vite", "TanStack Query", "PWA"],
+        "AI & DevOps": ["Gemini", "Docker", "GitHub Actions", "Sentry"],
+      },
+    },
+    description: {
+      fr: "Commandes et stock en temps réel pour une boucherie : une PWA simple, de la commande client à la gestion métier.",
+      en: "Real-time orders and inventory for a butcher: a simple PWA from customer checkout to day-to-day operations.",
+    },
+    headline: {
+      fr: "Sogo : j’ai remplacé les commandes WhatsApp d’une boucherie par une app temps réel",
+      en: "Sogo: replacing a butcher’s WhatsApp orders with a real-time app",
+    },
+    summary: {
+      fr: "PWA de commande et de gestion de stock pour un boucher qui vend à des restaurants et des particuliers. Pensée pour un utilisateur peu à l’aise avec le numérique : gros boutons, deux clics maximum, commande vocale.",
+      en: "An ordering and inventory PWA for a butcher serving restaurants and individuals. Designed for someone less comfortable with digital tools: large buttons, two taps maximum, and voice ordering.",
+    },
+    problem: {
+      fr: "Sacs de 5, 10 ou 20 kg, agneaux et moutons entiers sur commande : tout passait par téléphone et WhatsApp. Le stock n’était pas suivi.",
+      en: "Orders for 5, 10, or 20 kg bags, lambs, and whole sheep all came in by phone or WhatsApp, with no inventory tracking.",
+    },
+    goal: {
+      fr: "Réunir commandes, créneaux, paiements et stock dans une interface accessible, utilisable côté client comme côté boucher.",
+      en: "Bring orders, time slots, payments, and inventory into one accessible interface for both customers and the butcher.",
+    },
+    role: {
+      fr: "Conception, maquettes, API, interface et déploiement. Projet réalisé seul, de bout en bout.",
+      en: "Product design, mockups, API, interface, and deployment. Built independently from end to end.",
+    },
+    metrics: [
+      { value: "370+", label: { fr: "tests (RSpec, Vitest, Playwright)", en: "tests (RSpec, Vitest, Playwright)" } },
+      { value: "2", label: { fr: "espaces : client et boucher", en: "spaces: customer and butcher" } },
+      { value: "Temps réel", label: { fr: "statuts via Action Cable", en: "status updates via Action Cable" } },
+      { value: "0 €", label: { fr: "d’hébergement", en: "hosting" } },
+    ],
+    deliverables: [
+      { title: { fr: "Commandes temps réel", en: "Real-time orders" }, description: { fr: "Panier, créneaux et statuts pilotés par une machine à états AASM.", en: "Cart, time slots, and order status managed by an AASM state machine." } },
+      { title: { fr: "Assistant vocal IA", en: "AI voice assistant" }, description: { fr: "Gemini interprète « Ajoute dix sacs de côtes de 10 kg » ; le boucher confirme.", en: "Gemini interprets “Add ten 10 kg rib bags”; the butcher confirms the order." } },
+      { title: { fr: "Stock et alertes", en: "Inventory and alerts" }, description: { fr: "Arrivages, inventaire, seuils d’alerte et tâches Sidekiq.", en: "Deliveries, inventory, low-stock alerts, and Sidekiq jobs." } },
+      { title: { fr: "Factures et sécurité", en: "Invoices and security" }, description: { fr: "PDF avec Prawn, JWT, OAuth Google, Pundit et limites de requêtes.", en: "PDFs with Prawn, JWT, Google OAuth, Pundit, and rate limits." } },
+    ],
+    challenges: [
+      { title: { fr: "Messages en double dans le chat", en: "Duplicate chat messages" }, description: { fr: "Des abonnements WebSocket concurrents en mode strict React causaient des doublons. J’ai partagé l’abonnement et différé le désabonnement.", en: "Concurrent WebSocket subscriptions in React strict mode caused duplicates. I shared the subscription and deferred unsubscription." } },
+      { title: { fr: "Une IA fiable à coût zéro", en: "Reliable AI at no cost" }, description: { fr: "Des modèles Gemini de secours prennent le relais en cas de réponses 404, 429 ou 503.", en: "Fallback Gemini models take over when the API returns 404, 429, or 503 responses." } },
+      { title: { fr: "Une production gratuite mais robuste", en: "Robust free hosting" }, description: { fr: "Réveil du serveur, sauvegardes chiffrées nocturnes et limites de requêtes protègent le service.", en: "Server wake-ups, encrypted nightly backups, and rate limits help protect the service." } },
+    ],
+    details: {
+      need: { fr: "Remplacer les commandes dispersées par téléphone et WhatsApp par un parcours de commande traçable et un stock à jour.", en: "Replace scattered phone and WhatsApp orders with a trackable checkout flow and up-to-date inventory." },
+      contribution: { fr: "Conception, maquettes, API, interface et déploiement, seul.", en: "Product design, mockups, API, interface, and deployment, independently." },
+      features: { fr: ["Commandes temps réel, panier et créneaux.", "Assistant vocal Gemini avec confirmation par le boucher.", "Gestion du stock, des arrivages et des alertes.", "Factures PDF et authentification sécurisée."], en: ["Real-time orders, cart, and time slots.", "Gemini voice assistant with butcher confirmation.", "Inventory, deliveries, and alerts management.", "PDF invoices and secure authentication."] },
+    },
+    github: "https://github.com/silamakanK/sogo",
+    demo: "https://sogo-gules.vercel.app",
+    demoLabel: { fr: "Voir la démo", en: "View demo" },
+    wakeNote: { fr: "Le serveur gratuit peut mettre une minute à se réveiller.", en: "The free server may take a minute to wake up." },
+  },
+  {
     title: "NutriSmart",
     slug: "nutrismart",
+    context: { fr: "Pédagogique · en binôme", en: "Academic · pair project" },
+    color: "#B45309",
+    tint: "#FBF0E2",
+    tags: ["react", "ai"],
     context: { fr: "Projet pédagogique · réalisé en binôme", en: "Academic project · built in a pair" },
     stack: ["Next.js", "TypeScript", "Supabase", "OpenAI", "TailwindCSS", "Docker", "Vercel"],
     devops: ["Docker", "Vercel"],
@@ -72,6 +150,10 @@ export const projects = [
   {
     title: "Streemi",
     slug: "streemi",
+    context: { fr: "Scolaire · EEMI · 2026", en: "Academic · EEMI · 2026" },
+    color: "#B42318",
+    tint: "#F7E9E7",
+    tags: ["php-symfony", "ai"],
     context: { fr: "Projet scolaire · EEMI", en: "School project · EEMI" },
     stack: ["Symfony 7", "PHP 8.3", "Doctrine", "PostgreSQL", "Google Gemini", "Docker", "GitHub Actions", "AWS EC2"],
     devops: ["Docker"],
@@ -145,6 +227,10 @@ export const projects = [
   {
     title: "Bereta",
     slug: "bereta",
+    context: { fr: "Personnel · 2026", en: "Personal · 2026" },
+    color: "#166534",
+    tint: "#E8F2EA",
+    tags: ["java-angular"],
     context: { fr: "Application de gestion associative", en: "Association management application" },
     stack: ["Angular 21", "Java 21", "Spring Boot 3.5", "PostgreSQL", "Flyway", "Gradle", "GitHub Actions"],
     description: {
@@ -211,6 +297,10 @@ export const projects = [
   {
     title: "Mobili",
     slug: "mobili",
+    context: { fr: "Soutenance · EEMI", en: "Capstone · EEMI" },
+    color: "#1D4ED8",
+    tint: "#E8EEFB",
+    tags: ["react", "node.js"],
     context: { fr: "Projet de soutenance", en: "Capstone project" },
     stack: ["React", "Node.js", "Express", "PostgreSQL", "Neon", "Prisma", "Docker", "GitHub Actions", "SonarCloud", "Sentry"],
     devops: ["Docker", "GitHub Actions"],
@@ -250,6 +340,9 @@ export const projects = [
   {
     title: "PayApp",
     slug: "payapp",
+    color: "#6D28D9",
+    tint: "#F0EAFB",
+    tags: ["node.js"],
     stack: ["Node.js", "Express", "Vue.js", "PostgreSQL", "WebSocket"],
     description: {
       fr: "Plateforme de paiement en ligne modulaire : workflow synchrone/asynchrone, gestion marchands, émulateur PSP, remboursements partiels et tableaux de bord temps réel via WebSocket.",
@@ -260,6 +353,9 @@ export const projects = [
   {
     title: "Shape of You",
     slug: "shape-of-you",
+    color: "#0F766E",
+    tint: "#E4F3F1",
+    tags: ["php-symfony", "ai"],
     stack: ["Symfony", "AI", "PostgreSQL"],
     description: {
       fr: "Application qui détecte automatiquement les vêtements d'un utilisateur pour générer des recommandations de tenues personnalisées et durables, propulsées par l'IA.",
@@ -269,9 +365,33 @@ export const projects = [
   },
 ];
 
-const featuredOrder = ["streemi", "bereta", "nutrismart", "mobili"];
+const featuredOrder = ["sogo", "streemi", "bereta", "mobili", "nutrismart"];
 projects.sort((a, b) => {
   const aOrder = featuredOrder.indexOf(a.slug);
   const bOrder = featuredOrder.indexOf(b.slug);
   return (aOrder < 0 ? featuredOrder.length : aOrder) - (bOrder < 0 ? featuredOrder.length : bOrder);
+});
+
+projects.forEach((project) => {
+  project.ogImage = `/projects/og/${project.slug}.svg`;
+  project.featured ??= false;
+  project.status ??= null;
+  project.year ??= "[À COMPLÉTER]";
+  project.duration ??= { fr: "[À COMPLÉTER]", en: "[TO COMPLETE]" };
+  project.context ??= { fr: "[À COMPLÉTER]", en: "[TO COMPLETE]" };
+  project.summary ??= project.description;
+  project.role ??= { fr: "[À COMPLÉTER]", en: "[TO COMPLETE]" };
+  project.problem ??= project.details?.need ?? { fr: "[À COMPLÉTER]", en: "[TO COMPLETE]" };
+  project.goal ??= { fr: "[À COMPLÉTER]", en: "[TO COMPLETE]" };
+  project.deliverables ??= project.details?.features
+    ? project.details.features.fr.map((feature, index) => ({ title: { fr: feature, en: project.details.features.en[index] }, description: { fr: "", en: "" } }))
+    : [{ title: { fr: "[À COMPLÉTER]", en: "[TO COMPLETE]" }, description: { fr: "[À COMPLÉTER]", en: "[TO COMPLETE]" } }];
+  project.challenges ??= [{ title: { fr: "[À COMPLÉTER]", en: "[TO COMPLETE]" }, description: { fr: "[À COMPLÉTER]", en: "[TO COMPLETE]" } }];
+  project.metrics ??= [];
+  project.stackFull ??= { fr: { Technologies: project.stack }, en: { Technologies: project.stack } };
+  project.images ??= project.image
+    ? [{ src: project.image, label: { fr: `Capture d’écran de ${project.title}`, en: `${project.title} screenshot` } }]
+    : [];
+  project.demoUrl = project.demo || "";
+  project.codeUrl = project.github || "";
 });

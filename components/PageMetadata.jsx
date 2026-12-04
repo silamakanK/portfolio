@@ -13,16 +13,17 @@ function getSiteOrigin() {
   }
 }
 
-export default function PageMetadata({ title, description, path, locale, noindex = false }) {
+export default function PageMetadata({ title, description, path, locale, noindex = false, image: imagePath, imageAlt: customImageAlt }) {
   const siteOrigin = getSiteOrigin();
   const canonical = siteOrigin && !noindex
     ? new URL(path, `${siteOrigin}/`).toString()
     : undefined;
-  const image = siteOrigin ? `${siteOrigin}/images/og-portfolio-${locale}.jpg` : undefined;
+  const image = siteOrigin ? new URL(imagePath || `/images/og-portfolio-${locale}.jpg`, `${siteOrigin}/`).toString() : undefined;
   const ogLocale = locale === "en" ? "en_GB" : "fr_FR";
-  const imageAlt = locale === "en"
+  const imageAlt = customImageAlt || (locale === "en"
     ? "Portrait of Silamakan KAMISSOKO, Full-Stack Developer"
-    : "Portrait de Silamakan KAMISSOKO, Développeur Full Stack";
+    : "Portrait de Silamakan KAMISSOKO, Développeur Full Stack");
+  const imageType = image?.endsWith(".png") ? "image/png" : image?.endsWith(".svg") ? "image/svg+xml" : "image/jpeg";
 
   return (
     <Head>
@@ -37,7 +38,7 @@ export default function PageMetadata({ title, description, path, locale, noindex
       <meta property="og:description" content={description} />
       {canonical && <meta property="og:url" content={canonical} />}
       {image && <meta property="og:image" content={image} />}
-      {image && <meta property="og:image:type" content="image/jpeg" />}
+      {image && <meta property="og:image:type" content={imageType} />}
       {image && <meta property="og:image:width" content="1200" />}
       {image && <meta property="og:image:height" content="630" />}
       {image && <meta property="og:image:alt" content={imageAlt} />}

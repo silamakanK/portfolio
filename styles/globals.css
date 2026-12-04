@@ -3,44 +3,66 @@
 :root,
 [data-theme="dark"] {
   color-scheme: dark;
-  --background: #020617;
-  --surface: #0f172a;
-  --foreground: #e2e8f0;
-  --muted: #94a3b8;
-  --accent: #3b82f6;
-  --border: rgba(148, 163, 184, 0.22);
-  --panel: rgba(15, 23, 42, 0.7);
-  --panel-muted: rgba(148, 163, 184, 0.12);
-  --success: #4ade80;
+  --background: #0e0f12;
+  --surface: #17181c;
+  --foreground: #f2f2ee;
+  --muted: #c9cbd1;
+  --subtle: #9a9da5;
+  --accent: #6b86ff;
+  --border: #2a2c33;
+  --panel: #17181c;
+  --panel-muted: #23252b;
+  --success: #b7f0c8;
+  --success-bg: #14301e;
+  --success-dot: #16a34a;
   --error: #f87171;
 }
 
 [data-theme="light"] {
   color-scheme: light;
-  --background: #f7f9fc;
+  --background: #f7f7f4;
   --surface: #ffffff;
-  --foreground: #0b1120;
-  --muted: #475569;
-  --accent: #2563eb;
-  --border: rgba(100, 116, 139, 0.25);
-  --panel: rgba(255, 255, 255, 0.92);
-  --panel-muted: rgba(148, 163, 184, 0.15);
-  --success: #15803d;
+  --foreground: #111318;
+  --muted: #3a3d45;
+  --subtle: #5a5e68;
+  --accent: #2f54eb;
+  --border: #e4e4de;
+  --panel: #ffffff;
+  --panel-muted: #eeeee9;
+  --success: #14532d;
+  --success-bg: #e3f5e8;
+  --success-dot: #16a34a;
   --error: #b91c1c;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-inter);
-  --font-mono: var(--font-fira);
+  --font-sans: "Inter Variable", Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-display: "Space Grotesk Variable", "Space Grotesk", Inter, system-ui, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: var(--font-sans), system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-  transition: background 0.3s ease, color 0.3s ease;
+  font-family: var(--font-sans);
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display), var(--font-sans), sans-serif;
+  letter-spacing: -0.02em;
+}
+
+.container-page {
+  width: min(100% - 40px, 1200px);
+  margin-inline: auto;
+}
+
+.project-thumb {
+  background-color: var(--project-tint, var(--panel-muted));
+  color: var(--project-color, var(--foreground));
 }
 
 @layer base {
@@ -59,18 +81,3 @@ body {
   background-color: rgba(59, 130, 246, 0.35);
   color: var(--foreground);
 }
-
-@keyframes fade-up {
-  from { opacity: 0; transform: translateY(20px); }
-  to   { opacity: 1; transform: translateY(0); }
-}
-
-.animate-fade-up {
-  animation: fade-up 0.5s ease both;
-}
-
-.animate-fade-up-1 { animation: fade-up 0.5s 0.05s ease both; }
-.animate-fade-up-2 { animation: fade-up 0.5s 0.15s ease both; }
-.animate-fade-up-3 { animation: fade-up 0.5s 0.25s ease both; }
-.animate-fade-up-4 { animation: fade-up 0.5s 0.35s ease both; }
-.animate-fade-up-5 { animation: fade-up 0.5s 0.45s ease both; }

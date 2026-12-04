@@ -16,8 +16,8 @@ export const profile = {
     en: "Bac+5 Graduate · EEMI Paris",
   },
   availability: {
-    fr: "Recherche un CDI · Disponible immédiatement · Paris / Île-de-France",
-    en: "Seeking a permanent role · Available immediately · Paris / Île-de-France",
+    fr: "Ouvert aux opportunités : CDI, CDD, mission · Disponible immédiatement · Paris / Île-de-France",
+    en: "Open to opportunities: permanent, contract, freelance · Available immediately · Paris / Île-de-France",
   },
   experiences: [
     {

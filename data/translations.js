@@ -18,8 +18,8 @@ export const translations = {
     },
     metadata: {
       home: {
-        title: "Silamakan KAMISSOKO – Développeur Full Stack React / Node.js / Ruby on Rails",
-        description: "Développeur Full Stack diplômé de l’EEMI Paris, spécialisé en React, Node.js et Ruby on Rails. Recherche un CDI à Paris / Île-de-France.",
+        title: "Silamakan Kamissoko — Développeur Full Stack React, Ruby on Rails, Node.js",
+        description: "Développeur Full Stack (Bac+5 EEMI Paris), 3 ans d'expérience. Ouvert aux opportunités CDI, CDD ou mission à Paris / Île-de-France.",
       },
       about: {
         title: "À propos — Développeur Full Stack | Silamakan KAMISSOKO",
@@ -42,16 +42,30 @@ export const translations = {
       projectDetailSuffix: "Projet Full Stack | Silamakan KAMISSOKO",
     },
     hero: {
-      badge: "Ouvert aux opportunités en CDI",
-      role: "Développeur Full Stack React · Node.js · Ruby on Rails",
+      badge: "Ouvert aux opportunités · CDI, CDD, mission · Paris / IDF",
+      role: "Développeur Full Stack",
       name: profile.name,
-      description:
-        "Diplômé d'un Bac+5 (EEMI Paris), je conçois des API REST et des interfaces React, avec tests automatisés, CI/CD et déploiement cloud (Docker, AWS).",
+      headlineStart: "Je construis des applications web complètes,",
+      headlineAccent: "de l’API à la production.",
+      description: "React · Ruby on Rails · Node.js, 3 ans d’expérience et Bac+5 EEMI Paris. J’ai livré seul Sogo, une app de commande en production avec 370+ tests.",
       ctaProjects: "Voir mes projets",
-      ctaCv: "Télécharger mon CV",
       ctaContact: "Me contacter",
-      portraitRole: "Développeur Full Stack",
-      portraitDegree: profile.degree.fr,
+      portraitRole: "En production",
+      portraitDegree: "Sogo · Rails 8 + React 19",
+      stats: [["3 ans", "d’expérience"], ["4", "entreprises"], ["370+", "tests sur Sogo"], ["−40 %", "chargement (Soelog)" ]],
+      trust: "Ils m’ont fait confiance",
+      projectsHeading: "Ce que j’ai construit",
+      allProjects: "Tous les projets (7)",
+      journeyHeading: "3 ans en entreprise",
+      journeyLink: "Parcours complet et formation",
+      contactHeading: "Vous recrutez un développeur full stack ?",
+      contactText: "CDI, CDD ou mission : je suis disponible immédiatement, à Paris et en Île-de-France. Je réponds sous 24 h.",
+      readCase: "Lire l’étude de cas",
+      featured: "Projet phare",
+      production: "En production",
+      primaryProjectDescription: "Les commandes arrivaient par téléphone et WhatsApp, sans suivi de stock. J’ai conçu et livré seul une PWA pour les clients et le boucher : commandes en temps réel, assistant vocal IA, factures PDF.",
+      projectMetrics: ["370+ tests auto.", "2 espaces métier", "1 dev, de A à Z"],
+      footerCredit: "Conçu et codé par moi · Next.js · Vercel",
     },
     home: {
       skills: {
@@ -68,14 +82,13 @@ export const translations = {
       },
       projects: {
         title: "Projets en vedette",
-        description:
-          "Mobili, NutriSmart et Streemi illustrent mon travail sur des applications web, les données et leur déploiement.",
+        description: "Applications en production, projets personnels et projets EEMI.",
         cta: "Voir tous les projets",
       },
       contact: {
         title: "Un projet ou une opportunité ?",
         description:
-          "Je recherche un CDI et suis disponible immédiatement à Paris / Île-de-France. Contactez-moi pour échanger.",
+          "Ouvert aux opportunités de CDI, CDD ou mission, disponible immédiatement à Paris / Île-de-France.",
         cta: "Échanger avec moi",
       },
     },
@@ -95,7 +108,6 @@ export const translations = {
       source: "Code source",
       viewProject: "Voir le projet",
       viewSite: "Voir le site",
-      previewUnavailable: "Aperçu du projet indisponible",
     },
     projectDetail: {
       back: "Retour aux projets",
@@ -114,11 +126,26 @@ export const translations = {
       source: "Code source",
       demo: "Démo en ligne",
       noDemo: "Aucune démonstration publique n’est documentée pour ce projet.",
+      allProjects: "Tous les projets",
+      home: "Accueil",
+      previous: "Projet précédent",
+      next: "Projet suivant",
+      problem: "Le problème",
+      goal: "L’objectif",
+      delivered: "Ce que j’ai livré",
+      challenges: "Défis techniques",
+      roleLabel: "Rôle",
+      stackCategories: "Stack technique",
+      wakeNote: "Le serveur gratuit peut mettre une minute à se réveiller.",
+      details: "Détails",
     },
     projectsPage: {
       title: "Projets",
-      description:
-        "Une sélection de projets web, avec leur contexte, leur objectif métier, leurs technologies et leurs liens.",
+      eyebrow: "PROJETS · 7 RÉALISATIONS",
+      headline: "Tout ce que j’ai construit",
+      description: "Applications en production, projets personnels et projets EEMI. Filtrez par technologie pour voir ceux qui correspondent à votre poste.",
+      filters: ["Tous", "React", "Ruby on Rails", "Node.js", "Java / Angular", "PHP / Symfony", "IA"],
+      empty: "Aucun projet pour ce filtre.",
     },
     about: {
       title: "À propos",
@@ -128,8 +155,8 @@ export const translations = {
         contributions: "Contributions",
       },
       paragraphs: [
-        "Je suis Silamakan KAMISSOKO, développeur Full Stack diplômé d’un Bac+5 à l’EEMI Paris. J’aime concevoir des applications web utiles et fiables, des API aux bases de données et aux interfaces utilisateur.",
-        "J’ai acquis de l’expérience chez Wave Transport, Akilee, Soelog et HeberSenegal. Mes projets m’ont également permis de travailler sur les tests automatisés, les pipelines CI/CD et le suivi d’applications déployées.",
+        "Je suis Silamakan KAMISSOKO, développeur Full Stack diplômé d’un Bac+5 à l’EEMI Paris. Je conçois des applications web utiles et fiables, des API aux bases de données et aux interfaces utilisateur.",
+        "J’ai acquis de l’expérience chez Wave Transport, Akilee, Soelog et HeberSenegal. Mes projets m’ont aussi permis de travailler sur les tests automatisés, le CI/CD et le suivi d’applications déployées. Je suis ouvert aux opportunités de CDI, CDD ou mission.",
       ],
       contactCard: {
         title: "Coordonnées",
@@ -197,7 +224,7 @@ export const translations = {
     contact: {
       title: "Contactez-moi",
       intro:
-        "Développeur Full Stack React, Node.js et Ruby on Rails, diplômé de l’EEMI Paris, je recherche un CDI et suis disponible immédiatement à Paris / Île-de-France.",
+        "Développeur Full Stack React, Node.js et Ruby on Rails, diplômé de l’EEMI Paris, ouvert aux opportunités de CDI, CDD ou mission à Paris / Île-de-France.",
       form: {
         nameLabel: "Nom",
         namePlaceholder: "Votre nom",
@@ -258,8 +285,8 @@ export const translations = {
     },
     metadata: {
       home: {
-        title: "Silamakan KAMISSOKO – Full-Stack Developer React / Node.js / Ruby on Rails",
-        description: "EEMI Paris graduate building React interfaces and REST APIs with Node.js and Ruby on Rails. Seeking a permanent role in Paris.",
+        title: "Silamakan Kamissoko — Full-Stack Developer React, Ruby on Rails, Node.js",
+        description: "Full-Stack Developer (Bac+5 EEMI Paris), 3 years of experience. Open to permanent, contract, or freelance opportunities in Paris / Île-de-France.",
       },
       about: {
         title: "About — Full-Stack Developer | Silamakan KAMISSOKO",
@@ -271,7 +298,7 @@ export const translations = {
       },
       contact: {
         title: "Contact — Full-Stack Developer | Silamakan KAMISSOKO",
-        description: "Contact Silamakan KAMISSOKO, a React, Node.js, and Ruby on Rails Full-Stack Developer available immediately for a permanent role in Paris.",
+        description: "Contact Silamakan KAMISSOKO, a React, Node.js, and Ruby on Rails Full-Stack Developer open to opportunities in Paris.",
       },
       notFound: {
         title: "Page Not Found — Full-Stack Developer | Silamakan KAMISSOKO",
@@ -282,16 +309,30 @@ export const translations = {
       projectDetailSuffix: "Full-Stack Project | Silamakan KAMISSOKO",
     },
     hero: {
-      badge: "Open to permanent roles",
-      role: "Full-Stack Developer React · Node.js · Ruby on Rails",
+      badge: "Open to opportunities · Permanent, contract, freelance · Paris / Île-de-France",
+      role: "Full-Stack Developer",
       name: profile.name,
-      description:
-        "EEMI Paris graduate (Bac+5), I build REST APIs and React interfaces with automated tests, CI/CD, and cloud deployment (Docker, AWS).",
+      headlineStart: "I build complete web applications,",
+      headlineAccent: "from API to production.",
+      description: "React · Ruby on Rails · Node.js, 3 years of experience and a Bac+5 degree from EEMI Paris. I independently shipped Sogo, an ordering app in production with 370+ tests.",
       ctaProjects: "View my projects",
-      ctaCv: "Download my CV",
       ctaContact: "Get in touch",
-      portraitRole: "Full-Stack Developer",
-      portraitDegree: profile.degree.en,
+      portraitRole: "In production",
+      portraitDegree: "Sogo · Rails 8 + React 19",
+      stats: [["3 years", "of experience"], ["4", "companies"], ["370+", "Sogo tests"], ["−40%", "load time (Soelog)" ]],
+      trust: "Trusted by",
+      projectsHeading: "What I’ve built",
+      allProjects: "All projects (7)",
+      journeyHeading: "3 years in industry",
+      journeyLink: "Full experience and education",
+      contactHeading: "Are you hiring a full-stack developer?",
+      contactText: "Permanent, contract, or freelance: I’m available immediately in Paris and Île-de-France. I reply within 24 hours.",
+      readCase: "Read the case study",
+      featured: "Featured project",
+      production: "In production",
+      primaryProjectDescription: "Orders came in by phone and WhatsApp, with no inventory tracking. I designed and shipped a PWA for customers and the butcher: real-time orders, AI voice assistant, and PDF invoices.",
+      projectMetrics: ["370+ automated tests", "2 business spaces", "1 developer, end to end"],
+      footerCredit: "Designed and built by me · Next.js · Vercel",
     },
     home: {
       skills: {
@@ -308,14 +349,13 @@ export const translations = {
       },
       projects: {
         title: "Featured Projects",
-        description:
-          "Mobili, NutriSmart, and Streemi showcase my work on web applications, data, and deployment.",
+        description: "Production applications, personal work, and EEMI projects.",
         cta: "See all projects",
       },
       contact: {
         title: "A project or opportunity?",
         description:
-          "I’m seeking a permanent role and available immediately in Paris / Île-de-France. Get in touch to talk.",
+          "I’m open to permanent, contract, or freelance opportunities and available immediately in Paris / Île-de-France.",
         cta: "Contact me",
       },
     },
@@ -335,7 +375,6 @@ export const translations = {
       source: "Source code",
       viewProject: "View project",
       viewSite: "View site",
-      previewUnavailable: "Project preview unavailable",
     },
     projectDetail: {
       back: "Back to projects",
@@ -354,11 +393,26 @@ export const translations = {
       source: "Source code",
       demo: "Live demo",
       noDemo: "No public demo is documented for this project.",
+      allProjects: "All projects",
+      home: "Home",
+      previous: "Previous project",
+      next: "Next project",
+      problem: "The problem",
+      goal: "The goal",
+      delivered: "What I delivered",
+      challenges: "Technical challenges",
+      roleLabel: "Role",
+      stackCategories: "Technology stack",
+      wakeNote: "The free server may take a minute to wake up.",
+      details: "Details",
     },
     projectsPage: {
       title: "Projects",
-      description:
-        "A selection of web projects, with their context, purpose, technologies, and links.",
+      eyebrow: "PROJECTS · 7 BUILDS",
+      headline: "Everything I’ve built",
+      description: "Production applications, personal work, and EEMI projects. Filter by technology to find work relevant to your role.",
+      filters: ["All", "React", "Ruby on Rails", "Node.js", "Java / Angular", "PHP / Symfony", "AI"],
+      empty: "No projects for this filter.",
     },
     about: {
       title: "About",
@@ -368,8 +422,8 @@ export const translations = {
         contributions: "Contributions",
       },
       paragraphs: [
-        "I’m Silamakan KAMISSOKO, a Full-Stack Developer with a Bac+5 degree from EEMI Paris. I enjoy building useful, reliable web applications and working across APIs, databases, and user interfaces.",
-        "I have gained experience at Wave Transport, Akilee, Soelog, and HeberSenegal. My projects have also given me experience with automated testing, CI/CD, and monitoring deployed applications.",
+        "I’m Silamakan KAMISSOKO, a Full-Stack Developer with a Bac+5 degree from EEMI Paris. I build useful, reliable web applications across APIs, databases, and user interfaces.",
+        "I have gained experience at Wave Transport, Akilee, Soelog, and HeberSenegal. My projects have also given me experience with automated testing, CI/CD, and monitoring deployed applications. I’m open to permanent, contract, and freelance opportunities.",
       ],
       contactCard: {
         title: "Contact details",
@@ -437,7 +491,7 @@ export const translations = {
     contact: {
       title: "Get in Touch",
       intro:
-        "I’m an EEMI Paris graduate, focused on React, Node.js, and Ruby on Rails. I’m seeking a permanent role and available immediately in Paris / Île-de-France.",
+        "I’m an EEMI Paris graduate, focused on React, Node.js, and Ruby on Rails. I’m open to permanent, contract, and freelance opportunities in Paris / Île-de-France.",
       form: {
         nameLabel: "Name",
         namePlaceholder: "Your name",
