@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { FiArrowRight, FiArrowUpRight } from "react-icons/fi";
 import { useTranslations } from "@/context/LocaleContext";
@@ -6,6 +7,7 @@ export default function FeaturedProject({ project }) {
   const { content, locale } = useTranslations();
   const copy = content.hero;
   const labels = copy.projectMetrics;
+  const screenshots = [project.images?.[1], project.images?.[3]].filter(Boolean);
   return <article className="grid overflow-hidden rounded-[26px] border bg-[var(--surface)] lg:grid-cols-2" style={{ borderColor: "var(--border)" }}>
     <div className="flex flex-col p-6 sm:p-8 lg:p-10">
       <div className="flex flex-wrap gap-2 text-xs font-medium">
@@ -23,9 +25,8 @@ export default function FeaturedProject({ project }) {
       </div>
     </div>
     <div className="relative flex min-h-[310px] items-center justify-center gap-5 p-7 sm:min-h-[380px]" style={{ backgroundColor: project.tint }}>
-      {["Catalogue client", "Stock boucher"].map((label, index) => <div key={label} className={`relative flex h-[240px] w-[125px] items-center justify-center overflow-hidden rounded-[24px] border-[7px] border-[#111318] bg-[#f7f7f4] text-center text-xs text-[#5a5e68] shadow-sm sm:h-[285px] sm:w-[150px] ${index === 1 ? "mt-8" : "-mt-8"}`}>
-        <div className="absolute inset-2 rounded-[15px] border border-[#e4e4de]" />
-        <span className="z-10 max-w-20">{locale === "fr" ? "Capture à fournir" : "Screenshot needed"}<span className="mt-1 block opacity-70">{label}</span></span>
+      {screenshots.map((screenshot, index) => <div key={screenshot.src} className={`relative h-[240px] w-[125px] overflow-hidden rounded-[24px] border-[7px] border-[#111318] bg-[#f7f7f4] shadow-sm sm:h-[285px] sm:w-[150px] ${index === 1 ? "mt-8" : "-mt-8"}`}>
+        <Image src={screenshot.src} alt={screenshot.label?.[locale] || `Sogo screenshot ${index + 1}`} fill sizes="(max-width: 640px) 125px, 150px" className="object-cover" />
       </div>)}
     </div>
   </article>;

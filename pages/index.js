@@ -10,7 +10,7 @@ import { profile } from "@/data/profile";
 import { useTranslations } from "@/context/LocaleContext";
 import PageMetadata from "@/components/PageMetadata";
 
-const trustedBy = ["Wave Transport", "Akilee", "Soelog", "HeberSenegal", "EEMI Paris"];
+const trustedBy = ["Wave Transport", "Akilee", "Soelog", "HeberSenegal"];
 
 export default function Home() {
   const { content, locale } = useTranslations();
