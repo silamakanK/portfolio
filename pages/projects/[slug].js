@@ -58,11 +58,22 @@ export default function ProjectDetails({ slug }) {
         </div>
       </header>
 
-      <section aria-label={locale === "fr" ? `Captures ${project.title}` : `${project.title} screenshots`} className="grid gap-4 rounded-[26px] p-5 sm:p-8 lg:grid-cols-[1.6fr_.6fr]" style={{ backgroundColor: project.tint }}>
-        <ScreenshotFrame project={project} src={project.images?.[0]?.src} label={project.images?.[0]?.label?.[locale] || (locale === "fr" ? "Aperçu principal" : "Main view")} className="min-h-[260px] sm:min-h-[420px]" />
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-1">
-          {[1, 2].map((imageIndex) => <ScreenshotFrame key={imageIndex} project={project} src={project.images?.[imageIndex]?.src} useProjectImage={false} label={project.images?.[imageIndex]?.label?.[locale] || (locale === "fr" ? `Vue ${imageIndex}` : `View ${imageIndex}`)} className="min-h-[150px] sm:min-h-[200px]" />)}
-        </div>
+      <section aria-label={locale === "fr" ? `Captures ${project.title}` : `${project.title} screenshots`} className="rounded-[26px] p-5 sm:p-8" style={{ backgroundColor: project.tint }}>
+        {project.images?.length > 1 ? (
+          <div className="grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-3">
+            {project.images.map((image) => <figure key={image.src} className="overflow-hidden rounded-[18px] border bg-white p-2 sm:p-3" style={{ borderColor: `${project.color}24` }}>
+              <Image src={image.src} alt={image.label.fr} width={465} height={836} sizes="(max-width: 640px) 42vw, (max-width: 1024px) 40vw, 30vw" className="h-auto w-full rounded-xl object-contain" />
+              <figcaption className="px-1 pb-1 pt-3 text-xs font-medium leading-relaxed text-[var(--muted)] sm:text-sm">{image.label[locale]}</figcaption>
+            </figure>)}
+          </div>
+        ) : (
+          <div className="grid gap-4 lg:grid-cols-[1.6fr_.6fr]">
+            <ScreenshotFrame project={project} src={project.images?.[0]?.src} label={project.images?.[0]?.label?.[locale] || (locale === "fr" ? "Aperçu principal" : "Main view")} className="min-h-[260px] sm:min-h-[420px]" />
+            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-1">
+              {[1, 2].map((imageIndex) => <ScreenshotFrame key={imageIndex} project={project} src={project.images?.[imageIndex]?.src} useProjectImage={false} label={project.images?.[imageIndex]?.label?.[locale] || (locale === "fr" ? `Vue ${imageIndex}` : `View ${imageIndex}`)} className="min-h-[150px] sm:min-h-[200px]" />)}
+            </div>
+          </div>
+        )}
       </section>
 
       {fallbackMetrics.length > 0 && <MetricGrid metrics={fallbackMetrics} color={project.color} />}

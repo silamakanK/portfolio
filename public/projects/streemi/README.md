@@ -1,3 +1,5 @@
-# Capture d’écran à fournir
+# Captures Streemi
 
-Placer une capture authentique de l’interface Streemi dans ce dossier sous le nom `screenshot.png` (ou `.jpg`). Format paysage recommandé : 1600 × 900 px.
+- `decouverte-assistant.png` : catalogue de films avec l’assistant Streemi ouvert.
+- `administration-catalogue.png` : gestion du catalogue de films, séries et animés.
+- `screenshot.png` : aperçu principal déjà présent.

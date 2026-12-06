@@ -46,6 +46,13 @@ export const projects = [
       fr: "Conception, maquettes, API, interface et déploiement. Projet réalisé seul, de bout en bout.",
       en: "Product design, mockups, API, interface, and deployment. Built independently from end to end.",
     },
+    images: [
+      { src: "/projects/sogo/boucher-aujourdhui.png", label: { fr: "Tableau de bord du boucher — vue Aujourd’hui", en: "Butcher dashboard — Today view" } },
+      { src: "/projects/sogo/boucher-produits.png", label: { fr: "Catalogue des produits et prix", en: "Product catalogue and pricing" } },
+      { src: "/projects/sogo/assistant-vocal.png", label: { fr: "Assistant vocal Parler à Sogo", en: "Talk to Sogo voice assistant" } },
+      { src: "/projects/sogo/client-commandes.png", label: { fr: "Suivi des commandes côté client", en: "Customer order tracking" } },
+      { src: "/projects/sogo/client-chat.png", label: { fr: "Conversation entre le client et le boucher", en: "Customer and butcher chat" } },
+    ],
     metrics: [
       { value: "370+", label: { fr: "tests (RSpec, Vitest, Playwright)", en: "tests (RSpec, Vitest, Playwright)" } },
       { value: "2", label: { fr: "espaces : client et boucher", en: "spaces: customer and butcher" } },
@@ -220,6 +227,22 @@ export const projects = [
       fr: "Aperçu de l’interface Streemi fourni par Silamakan.",
       en: "Preview of the Streemi interface provided by Silamakan.",
     },
+    images: [
+      {
+        src: "/projects/streemi/decouverte-assistant.png",
+        label: {
+          fr: "Catalogue Streemi avec l’assistant IA ouvert",
+          en: "Streemi catalogue with the AI assistant open",
+        },
+      },
+      {
+        src: "/projects/streemi/administration-catalogue.png",
+        label: {
+          fr: "Back-office d’administration du catalogue de films et séries",
+          en: "Film and series catalogue administration back office",
+        },
+      },
+    ],
     github: "https://github.com/silamakanK/streemi",
     demo: "https://15-224-8-36.sslip.io",
     demoLabel: { fr: "Voir le site", en: "View site" },
